@@ -7075,6 +7075,205 @@
       "demoUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
       "repoUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check",
       "sourceContentSha256": "92936047fdff6e67aaa0fe5f6db3a6f0f3d2253a44db83e78cb97dcf23181977"
+    },
+    {
+      "id": "tari-ootle:component:sod-pay",
+      "key": "sod-pay",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Sod Pay",
+      "summary": "November 29, 2026: The creator announcement identifies the current app as live on Ootle mainnet. Both official mainnet catalogues and Veil show its matching SodPay template at epoch 39309, with nine exposed functions. The app provides payment links, badge-controlled claims and mutual amount reveal; a fixed requested amount is visible on the link. Cancellation is available only before payment. A funded Ootle wallet and transaction fees are required. The transaction-detail reader failed, so no individual payment or payout was independently established. Creator-reported tests were not rerun. This is an unaudited MVP; the recording is a genuine README walkthrough, not a payment demonstration. No wallet, transaction or third-party code was operated.",
+      "status": "Web app · Mainnet",
+      "cardStatus": "Web app · Mainnet",
+      "cardSummary": "Create private payment links on Ootle mainnet, with claim badges and optional mutual disclosure of settled amounts.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+      "repoUrl": "https://github.com/Anekenonso/Sod-Pay",
+      "docsUrl": "https://github.com/Anekenonso/Sod-Pay#readme",
+      "demoUrl": "https://sod-pay.vercel.app",
+      "creator": {
+        "name": "Anekenonso",
+        "url": "https://github.com/Anekenonso"
+      },
+      "license": "MIT",
+      "network": "Ootle mainnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:26b8c7ecc7102ffe07ed356e1bd9697a703c7df8",
+      "sourceUpdatedAt": "2026-11-28T19:01:07.604Z",
+      "lastAttemptAt": "2026-11-29T14:09:08.502708+00:00",
+      "lastCheckedAt": "2026-11-29T14:09:08.502708+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "sod-pay"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://medium.com/@anekenonso/get-paid-without-broadcasting-the-amount-sod-pay-on-tari-mainnet-bd57653107a3",
+          "platform": "Medium",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-sod-pay-20261129.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-sod-pay-20261129.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "864c2cc5e3c5ca492ab0773173cf4922dd3490d446999da8cde96c8323a346c1"
+    },
+    {
+      "id": "tari-ootle:component:ootlepass",
+      "key": "ootlepass",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "OotlePass",
+      "summary": "November 29, 2026: The hosted page offers simulation mode without a wallet. The README distinguishes a fixed-price pass purchase and membership NFT Rust MVP from simulated recurring capped pulls, cancellation/refunds, tiers and gated access. It credits earlier Sapient, allowance and Haunted Passport work. Esmeralda integration is described, but no deployed testnet or mainnet instance is established. Creator-reported cargo checks are not a full test or deployment result. MIT source and hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore private membership passes, renewal limits and gated access through a walletless browser simulation and Rust prototype.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+      "repoUrl": "https://github.com/meerpasha59-bit/ootlepass",
+      "docsUrl": "https://github.com/meerpasha59-bit/ootlepass#readme",
+      "demoUrl": "https://meerpasha59-bit.github.io/ootlepass/",
+      "creator": {
+        "name": "pashameer",
+        "url": "https://github.com/meerpasha59-bit"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; walletless simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:b1bfef29fe2f813f095d4ebd05e7e52c803d84fd",
+      "sourceUpdatedAt": "2026-11-29T05:36:43.654Z",
+      "lastAttemptAt": "2026-11-29T14:15:32.655468+00:00",
+      "lastCheckedAt": "2026-11-29T14:15:32.655468+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "ootlepass"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-ootlepass-20261129.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootlepass-20261129.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "275cfb1a652e1c8ab15af78409b9e2e782dfc6a9270c9bb27c44d38196754a9f"
+    },
+    {
+      "id": "tari-ootle:component:bookbond",
+      "key": "bookbond",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "BookBond",
+      "summary": "November 29, 2026: The creator announcement and README describe a walletless simulation of book lending with exact bonds, epoch deadlines, capped late/damage fees and an overdue replacement window. The Rust template has creator-reported engine tests and a WASM build, but the creator explicitly says it has not been published to Esmeralda or mainnet. Those tests were not rerun. MIT source and hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore book-club lending with refundable bonds, return deadlines, capped late fees and overdue replacement claims in a browser simulation.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/57",
+      "repoUrl": "https://github.com/cezo484/bookbond",
+      "docsUrl": "https://github.com/cezo484/bookbond#readme",
+      "demoUrl": "https://cezo484.github.io/bookbond/",
+      "creator": {
+        "name": "cezo484",
+        "url": "https://github.com/cezo484"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; walletless simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:7ade55d35770227ad2a73b9b87919e401ed474c6",
+      "sourceUpdatedAt": "2026-11-29T10:03:13.056Z",
+      "lastAttemptAt": "2026-11-29T14:15:32.655468+00:00",
+      "lastCheckedAt": "2026-11-29T14:15:32.655468+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "bookbond"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/57",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://medium.com/@melisim001/bookbond-a-book-lending-club-with-tari-bonds-8817d3fc6ec9",
+          "platform": "Medium",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-bookbond-20261129.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-bookbond-20261129.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "0bd913790465882bd190a3e3762ca97c6997a8f59e2bbbb68df5dd1087309348"
+    },
+    {
+      "id": "tari-ootle:component:celengan",
+      "key": "celengan",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Celengan",
+      "summary": "November 29, 2026: The hosted browser simulation demonstrates a goal vault whose owner can withdraw only after reaching the goal or deadline; there is no early-withdraw path. It uses simulated funds without connecting a wallet. The creator reports eleven JavaScript engine tests, but the Rust template was not compiled and no deployed Ootle network is established. Prototype XTM terminology is not evidence of a Tari L1 mainnet integration. MIT source and hosted text were reviewed. The linked Reddit short URL was unavailable to the text reader; the public forum remains the original discovery source. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated.",
+      "status": "Browser simulation · Goal or deadline unlock",
+      "cardStatus": "Browser simulation · Goal or deadline unlock",
+      "cardSummary": "Explore savings goals that unlock for their owner when the target amount or deadline is reached, using simulated funds.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+      "repoUrl": "https://github.com/dzatm/celengan-tari",
+      "docsUrl": "https://github.com/dzatm/celengan-tari#readme",
+      "demoUrl": "https://pantrypilot-93325.web.app/celengan-tari/",
+      "creator": {
+        "name": "dzatm",
+        "url": "https://github.com/dzatm"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; walletless simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:3aff60919fcc723f0a58aff3a5d6e50ae33049cd",
+      "sourceUpdatedAt": "2026-11-29T13:00:00.368Z",
+      "lastAttemptAt": "2026-11-29T14:15:32.655468+00:00",
+      "lastCheckedAt": "2026-11-29T14:15:32.655468+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "celengan"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.reddit.com/r/tari/s/DoAx6Xono4",
+          "platform": "Reddit",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-celengan-20261129.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-celengan-20261129.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "886098a1d1d84498c9c2142a65b73d5ffe8dc379355560ff4b15959b3ce060d9"
     }
   ],
   "opportunities": [

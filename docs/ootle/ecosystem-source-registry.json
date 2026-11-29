@@ -50390,6 +50390,284 @@
         "provenance"
       ],
       "nextReviewAt": "2026-11-29T14:00:00Z"
+    },
+    "tari-ootle:component:sod-pay": {
+      "id": "tari-ootle:component:sod-pay",
+      "title": "Sod Pay",
+      "sources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+        "https://github.com/Anekenonso/Sod-Pay",
+        "https://sod-pay.vercel.app",
+        "https://github.com/Anekenonso/Sod-Pay/releases",
+        "https://medium.com/@anekenonso/get-paid-without-broadcasting-the-amount-sod-pay-on-tari-mainnet-bd57653107a3"
+      ],
+      "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+      "sourceReviews": {
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/55": {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+          "hash": "9232e9d875425f3d1044b4dd3788190033e91cf87af92789debad3ea386ff30d",
+          "evidence": "work/daily-2026-11-29/priority-forum-reads.json",
+          "scope": "Full original topic and all replies/edits read.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://github.com/Anekenonso/Sod-Pay": {
+          "url": "https://github.com/Anekenonso/Sod-Pay",
+          "hash": "864c2cc5e3c5ca492ab0773173cf4922dd3490d446999da8cde96c8323a346c1",
+          "revision": "README-blob:26b8c7ecc7102ffe07ed356e1bd9697a703c7df8",
+          "evidence": "work/daily-2026-11-29/new-project-readmes.json",
+          "scope": "README source text reviewed; no repository code executed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://sod-pay.vercel.app": {
+          "url": "https://sod-pay.vercel.app",
+          "hash": "c51704491fafc7adc007e5c9ccd6d6b2a51c7967349234613176776e451a2628",
+          "evidence": "work/daily-2026-11-29/new-project-hosted-text.json",
+          "scope": "Batch receipt hash; server-extracted hosted text reviewed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        }
+      },
+      "lastSuccessfulReviewAt": null,
+      "observedAvailability": null,
+      "outcome": "pending",
+      "pendingReviewSources": [
+        "https://github.com/Anekenonso/Sod-Pay/releases",
+        "https://medium.com/@anekenonso/get-paid-without-broadcasting-the-amount-sod-pay-on-tari-mainnet-bd57653107a3"
+      ],
+      "blockedSources": [],
+      "changedSources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+        "https://github.com/Anekenonso/Sod-Pay",
+        "https://sod-pay.vercel.app"
+      ],
+      "reviewRequired": true,
+      "changedFields": [
+        "sourceEvidence"
+      ],
+      "reviewQueue": [
+        "copy",
+        "actions",
+        "details",
+        "recording",
+        "provenance"
+      ],
+      "nextReviewAt": "2026-11-30T14:00:00Z"
+    },
+    "tari-ootle:component:ootlepass": {
+      "id": "tari-ootle:component:ootlepass",
+      "title": "OotlePass",
+      "sources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+        "https://github.com/meerpasha59-bit/ootlepass",
+        "https://meerpasha59-bit.github.io/ootlepass/",
+        "https://github.com/meerpasha59-bit/ootlepass/releases"
+      ],
+      "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+      "sourceReviews": {
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/56": {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+          "hash": "d2545f1656612dc57a0b6942fcfddf6fd3d4db8fd750c6d4ce014af28241ee25",
+          "evidence": "work/daily-2026-11-29/priority-forum-reads.json",
+          "scope": "Full original topic and all replies/edits read.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://github.com/meerpasha59-bit/ootlepass": {
+          "url": "https://github.com/meerpasha59-bit/ootlepass",
+          "hash": "275cfb1a652e1c8ab15af78409b9e2e782dfc6a9270c9bb27c44d38196754a9f",
+          "revision": "README-blob:b1bfef29fe2f813f095d4ebd05e7e52c803d84fd",
+          "evidence": "work/daily-2026-11-29/new-project-readmes.json",
+          "scope": "README source text reviewed; no repository code executed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://meerpasha59-bit.github.io/ootlepass/": {
+          "url": "https://meerpasha59-bit.github.io/ootlepass/",
+          "hash": "c51704491fafc7adc007e5c9ccd6d6b2a51c7967349234613176776e451a2628",
+          "evidence": "work/daily-2026-11-29/new-project-hosted-text.json",
+          "scope": "Batch receipt hash; server-extracted hosted text reviewed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        }
+      },
+      "lastSuccessfulReviewAt": null,
+      "observedAvailability": null,
+      "outcome": "pending",
+      "pendingReviewSources": [
+        "https://github.com/meerpasha59-bit/ootlepass/releases"
+      ],
+      "blockedSources": [],
+      "changedSources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+        "https://github.com/meerpasha59-bit/ootlepass",
+        "https://meerpasha59-bit.github.io/ootlepass/"
+      ],
+      "reviewRequired": true,
+      "changedFields": [
+        "sourceEvidence"
+      ],
+      "reviewQueue": [
+        "copy",
+        "actions",
+        "details",
+        "recording",
+        "provenance"
+      ],
+      "nextReviewAt": "2026-11-30T14:00:00Z"
+    },
+    "tari-ootle:component:bookbond": {
+      "id": "tari-ootle:component:bookbond",
+      "title": "BookBond",
+      "sources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/57",
+        "https://github.com/cezo484/bookbond",
+        "https://cezo484.github.io/bookbond/",
+        "https://github.com/cezo484/bookbond/releases",
+        "https://medium.com/@melisim001/bookbond-a-book-lending-club-with-tari-bonds-8817d3fc6ec9"
+      ],
+      "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+      "sourceReviews": {
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/57": {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/57",
+          "hash": "6e9ed539eee8147fddf044593eedb8937e7fb502ede966de18322025a3fd1392",
+          "evidence": "work/daily-2026-11-29/priority-forum-reads.json",
+          "scope": "Full original topic and all replies/edits read.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://github.com/cezo484/bookbond": {
+          "url": "https://github.com/cezo484/bookbond",
+          "hash": "0bd913790465882bd190a3e3762ca97c6997a8f59e2bbbb68df5dd1087309348",
+          "revision": "README-blob:7ade55d35770227ad2a73b9b87919e401ed474c6",
+          "evidence": "work/daily-2026-11-29/new-project-readmes.json",
+          "scope": "README source text reviewed; no repository code executed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://cezo484.github.io/bookbond/": {
+          "url": "https://cezo484.github.io/bookbond/",
+          "hash": "c51704491fafc7adc007e5c9ccd6d6b2a51c7967349234613176776e451a2628",
+          "evidence": "work/daily-2026-11-29/new-project-hosted-text.json",
+          "scope": "Batch receipt hash; server-extracted hosted text reviewed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        }
+      },
+      "lastSuccessfulReviewAt": null,
+      "observedAvailability": null,
+      "outcome": "pending",
+      "pendingReviewSources": [
+        "https://github.com/cezo484/bookbond/releases",
+        "https://medium.com/@melisim001/bookbond-a-book-lending-club-with-tari-bonds-8817d3fc6ec9"
+      ],
+      "blockedSources": [],
+      "changedSources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/57",
+        "https://github.com/cezo484/bookbond",
+        "https://cezo484.github.io/bookbond/"
+      ],
+      "reviewRequired": true,
+      "changedFields": [
+        "sourceEvidence"
+      ],
+      "reviewQueue": [
+        "copy",
+        "actions",
+        "details",
+        "recording",
+        "provenance"
+      ],
+      "nextReviewAt": "2026-11-30T14:00:00Z"
+    },
+    "tari-ootle:component:celengan": {
+      "id": "tari-ootle:component:celengan",
+      "title": "Celengan",
+      "sources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+        "https://github.com/dzatm/celengan-tari",
+        "https://pantrypilot-93325.web.app/celengan-tari/",
+        "https://github.com/dzatm/celengan-tari/releases",
+        "https://www.reddit.com/r/tari/s/DoAx6Xono4"
+      ],
+      "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+      "sourceReviews": {
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/58": {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+          "hash": "aee596d2fd2fb25716c60b5a030f0aa3eb54f44f702947e437621e55d64cb43d",
+          "evidence": "work/daily-2026-11-29/priority-forum-reads.json",
+          "scope": "Full original topic and all replies/edits read.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://github.com/dzatm/celengan-tari": {
+          "url": "https://github.com/dzatm/celengan-tari",
+          "hash": "886098a1d1d84498c9c2142a65b73d5ffe8dc379355560ff4b15959b3ce060d9",
+          "revision": "README-blob:3aff60919fcc723f0a58aff3a5d6e50ae33049cd",
+          "evidence": "work/daily-2026-11-29/new-project-readmes.json",
+          "scope": "README source text reviewed; no repository code executed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        },
+        "https://pantrypilot-93325.web.app/celengan-tari/": {
+          "url": "https://pantrypilot-93325.web.app/celengan-tari/",
+          "hash": "c51704491fafc7adc007e5c9ccd6d6b2a51c7967349234613176776e451a2628",
+          "evidence": "work/daily-2026-11-29/new-project-hosted-text.json",
+          "scope": "Batch receipt hash; server-extracted hosted text reviewed.",
+          "lastAttemptAt": "2026-11-29T14:16:34.099Z",
+          "lastSuccessfulReadAt": "2026-11-29T14:16:34.099Z",
+          "status": "read",
+          "error": null
+        }
+      },
+      "lastSuccessfulReviewAt": null,
+      "observedAvailability": null,
+      "outcome": "pending",
+      "pendingReviewSources": [
+        "https://github.com/dzatm/celengan-tari/releases",
+        "https://www.reddit.com/r/tari/s/DoAx6Xono4"
+      ],
+      "blockedSources": [],
+      "changedSources": [
+        "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+        "https://github.com/dzatm/celengan-tari",
+        "https://pantrypilot-93325.web.app/celengan-tari/"
+      ],
+      "reviewRequired": true,
+      "changedFields": [
+        "sourceEvidence"
+      ],
+      "reviewQueue": [
+        "copy",
+        "actions",
+        "details",
+        "recording",
+        "provenance"
+      ],
+      "nextReviewAt": "2026-11-30T14:00:00Z"
     }
   },
   "resourceReviewSummary": {
