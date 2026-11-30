@@ -6037,7 +6037,7 @@
       "ecosystem": "tari-ootle",
       "group": "Community projects",
       "title": "CapPurse",
-      "summary": "November 22, 2026: A payer funds a vault and grants a helper spending limits, optional expiry and merchant restrictions. Limits do not reserve funds; payment also depends on the available vault balance. Amounts and memos are public and refunds are not provided. The creator explicitly says the template has not been published to Esmeralda or mainnet. Review used original submission text, README, license metadata and extracted public-page text. Creator test results were not rerun. This recording is a continuous README walkthrough with page scripts and downloads disabled; no wallet, funds or third-party code was operated.",
+      "summary": "November 30, 2026: The creator supplied a replacement Bluesky announcement after reporting that the earlier Reddit post was removed. The earlier original source is retained in the discovery history. November 22, 2026: A payer funds a vault and grants a helper spending limits, optional expiry and merchant restrictions. Limits do not reserve funds; payment also depends on the available vault balance. Amounts and memos are public and refunds are not provided. The creator explicitly says the template has not been published to Esmeralda or mainnet. Review used original submission text, README, license metadata and extracted public-page text. Creator test results were not rerun. This recording is a continuous README walkthrough with page scripts and downloads disabled; no wallet, funds or third-party code was operated.",
       "status": "Browser simulation · Rust source",
       "cardStatus": "Browser simulation · Rust source",
       "cardSummary": "Explore delegated spending caps, merchant allowlists and revocation through a walletless simulation and Rust vault template.",
@@ -6054,7 +6054,7 @@
       "platform": "Browser · Source code",
       "upstreamRevision": "963f64cc7d919b8ab0e1fe984892ca6b01437169",
       "sourceUpdatedAt": "2026-11-20T20:34:47.496Z",
-      "lastAttemptAt": "2026-11-22T18:20:20.370790+00:00",
+      "lastAttemptAt": "2026-11-30T14:14:02.139320+00:00",
       "lastCheckedAt": "2026-11-22T18:20:20.370790+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -6072,6 +6072,14 @@
           "url": "https://www.reddit.com/r/tari/comments/1y0bs1m/cappurse_a_spendcapped_allowance_vault_on_tari/",
           "platform": "Creator-linked source",
           "context": "Announcement linked by the creator"
+        },
+        {
+          "url": "https://bsky.app/profile/cappurse.bsky.social/post/3n3jjbhzo5k2c",
+          "platform": "Bluesky"
+        },
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/61",
+          "platform": "Tari Community forum"
         }
       ],
       "preview": {
@@ -6919,7 +6927,7 @@
       "ecosystem": "tari-ootle",
       "group": "Community projects",
       "title": "Stubmark",
-      "summary": "November 28, 2026: The edited creator post now directs readers to the project website, which links its walletless demo and explicitly identifies Esmeralda testnet. The project remains Testnet · Browser simulation. November 27, 2026: Transferable ticket NFTs can be refunded by their current holder before the cutoff, or after organizer cancellation. Refunds do not reopen seats. The organizer or authorized staff can check in each ticket once and issue a non-transferable attendance badge; organizer payout waits until the event ends. QR rotation is an off-chain application feature. Current Esmeralda explorer data confirms a committed template publication on November 27 with network byte 38 and a 2.29495 tTARI fee. Individual check-in receipt reads timed out or returned empty content, so the creator’s complete event-cycle claims are not independently established here. Creator-reported engine tests were not rerun. The linked demo is a walletless simulation; mainnet fee figures in the README are estimates, not measurements. MIT source and public creator evidence were reviewed. The genuine recording is a source/docs walkthrough with scripts and downloads disabled. No repository code, installed software, wallet or transaction was executed.",
+      "summary": "November 30, 2026: The creator clarified that payout and cancellation were covered by their engine tests and simulation, but were not run on testnet. Their current README warns that older Esmeralda transaction links may be absent from the public indexer. The staff-key cap is sixteen. The later post edit also refines comparisons and source links; the project remains Testnet with a browser simulation. November 28, 2026: The edited creator post now directs readers to the project website, which links its walletless demo and explicitly identifies Esmeralda testnet. The project remains Testnet · Browser simulation. November 27, 2026: Transferable ticket NFTs can be refunded by their current holder before the cutoff, or after organizer cancellation. Refunds do not reopen seats. The organizer or authorized staff can check in each ticket once and issue a non-transferable attendance badge; organizer payout waits until the event ends. QR rotation is an off-chain application feature. Current Esmeralda explorer data confirms a committed template publication on November 27 with network byte 38 and a 2.29495 tTARI fee. Individual check-in receipt reads timed out or returned empty content, so the creator’s complete event-cycle claims are not independently established here. Creator-reported engine tests were not rerun. The linked demo is a walletless simulation; mainnet fee figures in the README are estimates, not measurements. MIT source and public creator evidence were reviewed. The genuine recording is a source/docs walkthrough with scripts and downloads disabled. No repository code, installed software, wallet or transaction was executed.",
       "status": "Testnet · Browser simulation",
       "cardStatus": "Testnet · Browser simulation",
       "cardSummary": "Explore event tickets, holder refunds, one-time check-in and attendance badges through an Esmeralda template and walletless simulation.",
@@ -6935,8 +6943,8 @@
       "network": "Esmeralda testnet; walletless simulation",
       "platform": "Browser · Source code",
       "upstreamRevision": "README-blob:712c54c630a15f1675f049c0dfa4e09a1b7005f7",
-      "sourceUpdatedAt": "2026-11-27T17:23:09.372Z",
-      "lastAttemptAt": "2026-11-28T14:18:23.674810+00:00",
+      "sourceUpdatedAt": "2026-11-30T10:41:43.907Z",
+      "lastAttemptAt": "2026-11-30T14:14:02.138361+00:00",
       "lastCheckedAt": "2026-11-27T17:26:44.645002+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -7027,54 +7035,6 @@
       "lastAttemptAt": "2026-11-28T15:40:34.398937+00:00",
       "upstreamRevision": "forum-post:2517;version:1",
       "sourceContentSha256": "58385d29ee87dcb5e44143996b740916f5fe93582c7d3ed0692a5fa32fdbfa43"
-    },
-    {
-      "id": "tari-ootle:component:ootle-indexer-check",
-      "key": "ootle-indexer-check",
-      "type": "component",
-      "ecosystem": "tari-ootle",
-      "group": "Developer tools",
-      "title": "Ootle Indexer Check",
-      "summary": "November 27, 2026: LuxeDigitalNest publishes an MIT-licensed browser diagnostic tool for the two official Ootle indexers on mainnet and Esmeralda. Current hosted HTML returned HTTP 200 and exposes both network options, live-check and explicitly captured-testnet modes, retention estimates and JSON export. The two indexers share one provider; agreement is not independent consensus or proof of settlement. Configured retention does not establish whether an individual record exists. Creator-reported November 26 tests and live requests were not rerun. This is off-chain read-only tooling, not a deployed smart contract. The Reddit announcement has no comments and says its forum entry is still being prepared. The genuine recording shows the README with scripts and downloads disabled; no submission code, wallet, transaction or report download was executed.",
-      "status": "Web app · Read-only diagnostics",
-      "cardStatus": "Web app · Read-only diagnostics",
-      "cardSummary": "Compare public Ootle indexer health, readiness and retention windows, then export dated diagnostic observations without connecting a wallet.",
-      "sourceUrl": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
-      "docsUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check#readme",
-      "creator": {
-        "name": "LuxeDigitalNest",
-        "url": "https://github.com/luxedigitalnest"
-      },
-      "license": "MIT",
-      "network": "Ootle mainnet and Esmeralda; off-chain read-only diagnostics",
-      "platform": "Browser",
-      "upstreamRevision": "f08e464a378dee34f4e661a282af94ac6267fce9",
-      "sourceUpdatedAt": "2026-11-26",
-      "lastAttemptAt": "2026-11-27T18:47:28.826542+00:00",
-      "lastCheckedAt": "2026-11-27T18:47:28.826542+00:00",
-      "verification": "source-attested",
-      "readiness": "conceptual",
-      "tags": [
-        "ecosystem-resources",
-        "diagnostics",
-        "indexer"
-      ],
-      "discussionLinks": [
-        {
-          "url": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
-          "platform": "Reddit",
-          "context": "Original creator announcement; forum submission not yet established",
-          "publishedAt": "2026-11-26"
-        }
-      ],
-      "preview": {
-        "video": "https://lobby.tari.com/previews/community/resource-ootle-indexer-check-20261127.mp4",
-        "image": "https://lobby.tari.com/previews/community/resource-ootle-indexer-check-20261127.png",
-        "source": "Docs walkthrough"
-      },
-      "demoUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-      "repoUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check",
-      "sourceContentSha256": "92936047fdff6e67aaa0fe5f6db3a6f0f3d2253a44db83e78cb97dcf23181977"
     },
     {
       "id": "tari-ootle:component:sod-pay",
@@ -7274,6 +7234,166 @@
         "source": "Docs walkthrough"
       },
       "sourceContentSha256": "886098a1d1d84498c9c2142a65b73d5ffe8dc379355560ff4b15959b3ce060d9"
+    },
+    {
+      "id": "tari-ootle:component:ootle-indexer-check",
+      "key": "ootle-indexer-check",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Developer tools",
+      "title": "Ootle Indexer Check",
+      "summary": "November 30, 2026: The creator has now submitted this existing tool to the November MVP thread. Current README content matches the previously reviewed version. November 27, 2026: LuxeDigitalNest publishes an MIT-licensed browser diagnostic tool for the two official Ootle indexers on mainnet and Esmeralda. Current hosted HTML returned HTTP 200 and exposes both network options, live-check and explicitly captured-testnet modes, retention estimates and JSON export. The two indexers share one provider; agreement is not independent consensus or proof of settlement. Configured retention does not establish whether an individual record exists. Creator-reported November 26 tests and live requests were not rerun. This is off-chain read-only tooling, not a deployed smart contract. The Reddit announcement has no comments and says its forum entry is still being prepared. The genuine recording shows the README with scripts and downloads disabled; no submission code, wallet, transaction or report download was executed.",
+      "status": "Web tool · Mainnet and Testnet",
+      "cardStatus": "Web tool · Mainnet and Testnet",
+      "cardSummary": "Compare public Ootle indexer health, epochs and retention settings, then export dated diagnostics without connecting a wallet.",
+      "sourceUrl": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
+      "repoUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check",
+      "docsUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check#readme",
+      "demoUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+      "creator": {
+        "name": "LuxeDigitalNest",
+        "url": "https://github.com/luxedigitalnest"
+      },
+      "license": "MIT",
+      "network": "Ootle mainnet and Esmeralda testnet",
+      "platform": "Browser",
+      "upstreamRevision": "README-blob:7d3d2518e6484f34f50c9f7cfa77b24ba57e07fd",
+      "sourceUpdatedAt": "2026-11-30T00:06:23.096Z",
+      "lastAttemptAt": "2026-11-30T14:12:11.264991+00:00",
+      "lastCheckedAt": "2026-11-27T18:47:28.826542+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "diagnostics",
+        "indexer"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
+          "platform": "Reddit",
+          "context": "Original creator announcement; forum submission not yet established",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/59",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.youtube.com/post/Ugkx41W7XrK6BuyXXoK9iXUs_zNGIWQrS7r-",
+          "platform": "YouTube",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-ootle-indexer-check-20261127.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootle-indexer-check-20261127.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "92936047fdff6e67aaa0fe5f6db3a6f0f3d2253a44db83e78cb97dcf23181977"
+    },
+    {
+      "id": "tari-ootle:component:ootlegift",
+      "key": "ootlegift",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "OotleGift",
+      "summary": "November 30, 2026: The current demo uses simulated amounts and local browser state. The Rust template stores a SHA-256 code hash; anyone holding the code can redeem once, and only the creator can reclaim after expiry. Cards without an expiry cannot be reclaimed. The creator reports engine tests, but publication is explicitly pending a funded Esmeralda account; neither testnet nor mainnet deployment is established. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore gift cards redeemed with secret codes and reclaimed after expiry through a walletless browser simulation.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/60",
+      "repoUrl": "https://github.com/5himq/ootlegift",
+      "docsUrl": "https://github.com/5himq/ootlegift#readme",
+      "demoUrl": "https://5himq.github.io/ootlegift/",
+      "creator": {
+        "name": "zun_works",
+        "url": "https://github.com/5himq"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; walletless simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:4dae758a5e244cbc1a6143859e7417ce5f2bae56",
+      "sourceUpdatedAt": "2026-11-30T02:54:03.541Z",
+      "lastAttemptAt": "2026-11-30T14:14:51.309012+00:00",
+      "lastCheckedAt": "2026-11-30T14:14:51.309012+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "ootlegift"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/60",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://bsky.app/profile/zunworks.bsky.social/post/3n3ipzuhjnk2c",
+          "platform": "Bluesky",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-ootlegift-20261130.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootlegift-20261130.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "2dda643d4280d0e8957e47cd105824f19c628ae7f43de841aec89412bd7205f4"
+    },
+    {
+      "id": "tari-ootle:component:ootle-milestone-escrow",
+      "key": "ootle-milestone-escrow",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Ootle Escrow — Milestones",
+      "summary": "November 30, 2026: The creator explicitly states that the template is not published to Esmeralda or mainnet. The browser demo simulates one to eight milestones, exact funding, buyer approval, arbiter splits and refunds for undelivered expired work. Delivered work is never automatically refunded. Amounts are public; a disputed milestone can remain locked if the arbiter never rules. Creator-reported engine and simulation tests were not rerun. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore freelance milestone payments, dispute splits and overdue refunds through a walletless escrow simulation and Rust template.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/63",
+      "repoUrl": "https://github.com/darendrarp/ootle-escrow",
+      "docsUrl": "https://github.com/darendrarp/ootle-escrow#readme",
+      "demoUrl": "https://darendrarp.github.io/ootle-escrow/",
+      "creator": {
+        "name": "darendrarp",
+        "url": "https://github.com/darendrarp"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; walletless simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:5551547cad5382cb9619d1f794c2421c049c20c6",
+      "sourceUpdatedAt": "2026-11-30T13:46:07.248Z",
+      "lastAttemptAt": "2026-11-30T14:24:19.028803+00:00",
+      "lastCheckedAt": "2026-11-30T14:24:19.028803+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "ootle-milestone-escrow"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/63",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://bsky.app/profile/darendrarp.bsky.social/post/3n3jjtcwdsk23",
+          "platform": "Bluesky",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-ootle-milestone-escrow-20261130.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootle-milestone-escrow-20261130.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "16f41679acbae268d65537ed0b53102fd56d32d0cdaacafe53d87d024b102acc"
     }
   ],
   "opportunities": [
