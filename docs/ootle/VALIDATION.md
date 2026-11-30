@@ -154,3 +154,9 @@ Seven catalog and UI dependency checks pass. The production build and browser ac
 
 ## November 19 static deployment response policy
 The CI web artifact previously omitted root vercel.json, so deploying the static directory did not carry its security headers. package-web now includes the reviewed response policy with build/install disabled and the artifact root as output. The existing canonical Lobby domain is allowed for recordings alongside its preview alias. A packaging fixture verifies retained headers, static settings and checksummed configuration; six packaging/security regression checks pass, and the existing real production build repackages and verifies successfully. Exact merged artifact deployment and live response/header/playback acceptance remain required.
+
+## Curve25519 advisory maintenance — 2026-11-30
+
+Updated curve25519-dalek from 5.0.0 to 5.1.0 in both Counter lockfiles and the embedded starter file map after RUSTSEC-2026-0620 appeared in the exact-revision CI audit. The advisory concerns the x86_64 AVX-512 backend; the reviewed CI and hosted build configuration do not opt into AVX-512 or target-cpu=native. This scope observation is not a claim that every downstream build is unaffected.
+
+Cargo resolved the patched version without changing other packages. On Rust 1.99.1, the starter authorization/rollback tests (2), remix example tests (3), both locked release WASM builds and embedded-template parity pass. Reuse the existing Linux engine, companion, web build and strict Rust audit jobs for merged-revision validation; no audit exception was added. No wallet or network transaction was executed.
