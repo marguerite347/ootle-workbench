@@ -7394,6 +7394,561 @@
         "source": "Docs walkthrough"
       },
       "sourceContentSha256": "16f41679acbae268d65537ed0b53102fd56d32d0cdaacafe53d87d024b102acc"
+    },
+    {
+      "id": "tari-ootle:component:arisan-vault",
+      "key": "arisan-vault",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Arisan Vault",
+      "summary": "December 1, 2026: The creator provides Rust source and a local browser simulation, with no current deployed-network claim. Members and rotation are fixed at creation. If a member stops depositing, earlier deposits can remain locked: no refund, kick or deadline path is implemented. Payout returns a bucket; the calling transaction delivers it to the intended member. Creator-reported tests were not rerun. MIT source and the original creator submission were reviewed; the README provides the local simulation path. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Source code · Deposits may lock",
+      "cardStatus": "Source code · Deposits may lock",
+      "cardSummary": "Explore rotating savings contributions and ordered payouts through an Ootle template and walletless simulation source.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
+      "repoUrl": "https://github.com/jkislew/tari-arisan-vault",
+      "docsUrl": "https://github.com/jkislew/tari-arisan-vault#readme",
+      "creator": {
+        "name": "jimkis",
+        "url": "https://github.com/jkislew"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; source and local simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:b2b4f8d4b51f73afe56ded39d16a078f21391ccc",
+      "sourceUpdatedAt": "2026-11-30T16:22:28.003Z",
+      "lastAttemptAt": "2026-12-01T14:08:13.602216+00:00",
+      "lastCheckedAt": "2026-12-01T14:08:13.602216+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "arisan-vault"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-arisan-vault-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-arisan-vault-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "3f2a4ed32f1e9ea1eb120457e4ace822d2b28a5c1fccbd5c59e9f3f31d3838ea"
+    },
+    {
+      "id": "tari-ootle:component:doorlist",
+      "key": "doorlist",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Doorlist",
+      "summary": "December 1, 2026: The creator identifies Esmeralda only. The current official testnet indexer returns the Doorlist template with 26 functions. Email or wallet sign-in is required for the hosted app; its text was not returned by the reader. Resale caps apply through the component; direct NFT transfers can bypass them. Public purchase calls link the buyer. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Testnet · Ticketing app",
+      "cardStatus": "Testnet · Ticketing app",
+      "cardSummary": "Explore event tickets, QR check-in, attendance badges and contract-mediated resale through an Esmeralda ticketing application.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/65",
+      "repoUrl": "https://github.com/HeIsRav3n/doorlist",
+      "docsUrl": "https://github.com/HeIsRav3n/doorlist#readme",
+      "demoUrl": "https://doorlist-0zzy.onrender.com",
+      "creator": {
+        "name": "RAV3N",
+        "url": "https://github.com/HeIsRav3n"
+      },
+      "license": "MIT",
+      "network": "Esmeralda testnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:fed5def2333f366e219679b02945daa217f6242c",
+      "sourceUpdatedAt": "2026-11-30T16:22:36.418Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "experimental",
+      "tags": [
+        "ecosystem-resources",
+        "doorlist"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/65",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cOqPdUHpz0k",
+          "platform": "YouTube",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-doorlist-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-doorlist-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "e119a476c2a340ad118e65382cba0535de35f5a2e2ade2e2a874b807d0ade6bc"
+    },
+    {
+      "id": "tari-ootle:component:wasiat",
+      "key": "wasiat",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Wasiat",
+      "summary": "December 1, 2026: The hosted page explicitly presents a simulation. Rust template source is available; neither network deployment is established. The owner can refresh the inactivity deadline or cancel the whole vault, and the beneficiary can claim after the deadline. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore inheritance-vault heartbeats, beneficiary claims after inactivity and owner cancellation through a walletless browser simulation.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/66",
+      "repoUrl": "https://github.com/dimasamirul1899-afk/tari-wasiat-vault",
+      "docsUrl": "https://github.com/dimasamirul1899-afk/tari-wasiat-vault#readme",
+      "demoUrl": "https://dimasamirul1899-afk.github.io/tari-wasiat-vault/web/index.html",
+      "creator": {
+        "name": "WAJEXYZ",
+        "url": "https://github.com/dimasamirul1899-afk"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; browser simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:1ff3ebb5495a60f2f98747a7d01f8e1831719fe3",
+      "sourceUpdatedAt": "2026-11-30T16:22:42.750Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "wasiat"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/66",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.reddit.com/u/zyxejaw/s/VdETwc2KLo",
+          "platform": "Reddit",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-wasiat-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-wasiat-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "f1808eb6be0d886655d87e80b60f6447e42a363f7cadb212633b340c9956da99"
+    },
+    {
+      "id": "tari-ootle:component:ootle-guard",
+      "key": "ootle-guard",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "OotleGuard",
+      "summary": "December 1, 2026: The README and hosted text describe mainnet and Esmeralda read-only indexer inspection, manifest heuristics and a treasury simulation. No deployment receipt for its own vault was established. Warnings and fee estimates are creator-provided analysis, not a security audit or guaranteed protection. No transaction was submitted. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Web tool · Vault simulation",
+      "cardStatus": "Web tool · Vault simulation",
+      "cardSummary": "Inspect Ootle manifests and published template interfaces, with a separate simulated treasury-vault workflow and heuristic transaction warnings.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/67",
+      "repoUrl": "https://github.com/frds3445/ootle-guard",
+      "docsUrl": "https://github.com/frds3445/ootle-guard#readme",
+      "demoUrl": "https://frds3445.github.io/ootle-guard/",
+      "creator": {
+        "name": "frds3445",
+        "url": "https://github.com/frds3445"
+      },
+      "license": "MIT",
+      "network": "Read-only mainnet and Esmeralda inspection described; vault deployment unconfirmed",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:0f8ff814ffc57fe241d3dbf0738a0b4e2a3dd55f",
+      "sourceUpdatedAt": "2026-11-30T19:26:52.056Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "ootle-guard"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/67",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.reddit.com/r/tari/comments/1y9dne0/ootleguard_preflight_manifest_firewall_live/",
+          "platform": "Reddit",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-ootle-guard-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootle-guard-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "e30b45480aad8e2d2eff99b3db189c42eb46aca43f2aba937263d73f7695a472"
+    },
+    {
+      "id": "tari-ootle:component:tacita",
+      "key": "tacita",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "tacita",
+      "summary": "December 1, 2026: The creator documents a mainnet Campaign template and CLI payouts for up to 16 recipients. The current official mainnet indexer returns the documented component as up, version 1. The contract records the total and count, not each recipient share; checking the fingerprint requires the complete list. Creator examples use test accounts. The website checks fingerprints; payout operations require wallet tooling. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Mainnet · CLI and web tool",
+      "cardStatus": "Mainnet · CLI and web tool",
+      "cardSummary": "Prepare grouped confidential bounty or ambassador payouts and compare a complete recipient list against its published fingerprint.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/68",
+      "repoUrl": "https://github.com/hackid02/tacita",
+      "docsUrl": "https://github.com/hackid02/tacita#readme",
+      "demoUrl": "https://hackid02.github.io/tacita",
+      "creator": {
+        "name": "hackid",
+        "url": "https://github.com/hackid02"
+      },
+      "license": "MIT",
+      "network": "Ootle mainnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:5a94b0173d736e70bb65c8f40742f1e1d4cb731e",
+      "sourceUpdatedAt": "2026-11-30T19:26:58.380Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "experimental",
+      "tags": [
+        "ecosystem-resources",
+        "tacita"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/68",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://youtu.be/n1RHQiEAPUk",
+          "platform": "YouTube",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-tacita-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-tacita-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "718b622182650f4e6094b50f8ee82a86c354469f7c4661bf1d4c36957fada3d3"
+    },
+    {
+      "id": "tari-ootle:component:bersama",
+      "key": "bersama",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "BERSAMA",
+      "summary": "December 1, 2026: The November 27–28 README update and current official testnet template supersede the older undeployed note. The indexer returns Bersama with 12 functions. The hosted demo remains a simulation. Threshold approvals govern streams and cancellation; reserves are allocated at proposal time. Amounts are public. Simulated 20-second epochs do not represent network timing. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Testnet template · Browser simulation",
+      "cardStatus": "Testnet template · Browser simulation",
+      "cardSummary": "Explore shared-treasury approvals, scheduled payment streams and cancellation through an Esmeralda template and walletless browser simulation.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/69",
+      "repoUrl": "https://github.com/araupooo/bersama",
+      "docsUrl": "https://github.com/araupooo/bersama#readme",
+      "demoUrl": "https://araupooo.github.io/bersama/",
+      "creator": {
+        "name": "myoseoja",
+        "url": "https://github.com/araupooo"
+      },
+      "license": "MIT",
+      "network": "Esmeralda template; browser simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:c13a0a92cab38911e3dd8795cfda7c35fdfb19b6",
+      "sourceUpdatedAt": "2026-11-30T23:23:39.736Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "experimental",
+      "tags": [
+        "ecosystem-resources",
+        "bersama"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/69",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.reddit.com/r/tari/comments/1y9n2yg/bersama_a_shared_treasury_that_streams_pay_on/",
+          "platform": "Reddit",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-bersama-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-bersama-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "65776ad4b168b381f338d3bf243a9e56475ce38cd43433134fda6899742b421d"
+    },
+    {
+      "id": "tari-ootle:component:auction-house",
+      "key": "auction-house",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Auction House",
+      "summary": "December 1, 2026: The edited creator submission identifies Esmeralda deployment; the current official testnet indexer returns Auction with four functions. This supersedes older future-tense README deployment wording. The template returns outbid funds, permits settlement after the deadline and splits proceeds 99 percent to the seller and 1 percent to fees. Seller cancellation is allowed only before bids. Hosted-page text was not returned; the recording reviews source documentation. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Testnet template",
+      "cardStatus": "Testnet template",
+      "cardSummary": "Explore NFT and fungible-asset auctions with outbid refunds, deadline settlement and a fixed seller-fee split.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/70",
+      "repoUrl": "https://github.com/canyahale/tari-auction-house",
+      "docsUrl": "https://github.com/canyahale/tari-auction-house#readme",
+      "demoUrl": "https://canyahale.github.io/tari-auction-house/",
+      "creator": {
+        "name": "otoyo4real",
+        "url": "https://github.com/canyahale"
+      },
+      "license": "MIT",
+      "network": "Esmeralda testnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:52290173d71c0b44fab8665cd2af7e882932e844",
+      "sourceUpdatedAt": "2026-12-01T09:55:46.511Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "experimental",
+      "tags": [
+        "ecosystem-resources",
+        "auction-house"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/70",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://x.com/Crist1133/status/2127702837496881649",
+          "platform": "X",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-auction-house-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-auction-house-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "7a4a23e1bd78bb4f5868dd6d315ae5c579caf4f5396ed10efe8b369382171d2a"
+    },
+    {
+      "id": "tari-ootle:component:replystamp",
+      "key": "replystamp",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "ReplyStamp",
+      "summary": "December 1, 2026: The creator explicitly describes an undeployed simulation. One browser plays every role and message delivery is simulated. The recipient can reply and collect, waive payment, or leave funds refundable after expiry. The minimum is a client convention; a junk answer can still collect a stamp and set the response flag. This is not proof of meaningful replies or reputation quality. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore refundable message stamps, recipient replies and response histories through a walletless browser simulation and Ootle template source.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/71",
+      "repoUrl": "https://github.com/Snedz/replystamp",
+      "docsUrl": "https://github.com/Snedz/replystamp#readme",
+      "demoUrl": "https://snedz.github.io/replystamp/",
+      "creator": {
+        "name": "snowdenzeng",
+        "url": "https://github.com/Snedz"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; browser simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:f507af66f4e0f0ee103356d8672d65a8db8474c4",
+      "sourceUpdatedAt": "2026-11-30T23:28:16.603Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "replystamp"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/71",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://youtu.be/4-yTQDvLnQU",
+          "platform": "YouTube",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-replystamp-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-replystamp-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "55afb5e25641ee7ec8e420100abe0dc169f63152deac0e8dfd828ad56bc33b7e"
+    },
+    {
+      "id": "tari-ootle:component:verdict",
+      "key": "verdict",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Verdict",
+      "summary": "December 1, 2026: The creator identifies mainnet Court, MilestoneEscrow and PaymentEscrow templates, all present in the current published-template catalogue. The official mainnet indexer returns the documented Court component as up, version 16. Escrows retain funds and execute rulings; initial panels have three jurors and appeals use seven. The documented first dispute used creator-controlled accounts, not an independently observed customer case. Bonds and dispute fees apply. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Mainnet · Arbitration tooling",
+      "cardStatus": "Mainnet · Arbitration tooling",
+      "cardSummary": "Explore bonded-juror dispute rulings for milestone and payment escrows, with commit-reveal votes and a larger appeal panel.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/72",
+      "repoUrl": "https://github.com/Jayanng/verdict",
+      "docsUrl": "https://github.com/Jayanng/verdict#readme",
+      "demoUrl": "https://verdict-tari.vercel.app/",
+      "creator": {
+        "name": "RastaDev",
+        "url": "https://github.com/Jayanng"
+      },
+      "license": "MIT",
+      "network": "Ootle mainnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:b92f33e6ec3aba41a1612e656ced56667c287d38",
+      "sourceUpdatedAt": "2026-11-30T23:28:21.279Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "experimental",
+      "tags": [
+        "ecosystem-resources",
+        "verdict"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/72",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://medium.com/@adejokebtc/the-deal-broke-the-money-is-stuck-three-strangers-decide-86b3f4b22efd",
+          "platform": "Medium",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-verdict-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-verdict-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "a2130d07eaf12af76e961166c2cda91abf6eb7761878fe1d6cb3382ac93a7b9e"
+    },
+    {
+      "id": "tari-ootle:component:meetstone",
+      "key": "meetstone",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "MeetStone",
+      "summary": "December 1, 2026: The hosted experience is a simulation and no network deployment is established. Claim links are copyable bearer tokens, not proof of unique humans or physical attendance. The current template lacks organizer access controls and does not enforce the proposed nullifier derivation. Counts are public from the first cast. Physical tapping and privacy improvements remain future work; displayed simulation fees and credentials do not establish live behavior. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Browser simulation",
+      "cardStatus": "Browser simulation",
+      "cardSummary": "Explore claim-ticket attendance counts and organizer views through a browser simulation, with Ootle template source for further development.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/73",
+      "repoUrl": "https://github.com/jiggy-cadence/meetstone",
+      "docsUrl": "https://github.com/jiggy-cadence/meetstone#readme",
+      "demoUrl": "https://jiggy-cadence.github.io/meetstone/",
+      "creator": {
+        "name": "Jiggy",
+        "url": "https://github.com/jiggy-cadence"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; browser simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:3ae0fcf7e9d23fe83537e34bd1c0412a629ebe78",
+      "sourceUpdatedAt": "2026-11-30T23:28:25.723Z",
+      "lastAttemptAt": "2026-12-01T14:19:28.625110+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:28.625110+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "meetstone"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/73",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://medium.com/@jiggyjigsters/meetstone-attendance-as-a-count-not-a-list-4b9aa3446e89",
+          "platform": "Medium",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-meetstone-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-meetstone-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "0c3b09f2438214bf352779fcd26a0c8fabbbf65f55c09f322a144eaf1c13783e"
+    },
+    {
+      "id": "tari-ootle:component:frisket",
+      "key": "frisket",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Frisket",
+      "summary": "December 1, 2026: The current mainnet template catalogue contains the creator's FrisketDesk address, and the hosted page identifies mainnet with that same address. Every Try both sides action sends real mainnet transactions; none was operated. The creator describes partial sketch payment, payment on encrypted-key claim, deadline refunds and an arbiter path with a timeout split. Amounts are public and order-link secrets must be protected. These are source-backed design descriptions, not independently tested payment guarantees. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Mainnet · Escrow · Transactions spend funds",
+      "cardStatus": "Mainnet · Escrow · Transactions spend funds",
+      "cardSummary": "Explore commission escrow with sketch payments, encrypted final delivery, deadline refunds and an arbiter-assisted dispute path.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/74",
+      "repoUrl": "https://github.com/RaYYeR220/frisket",
+      "docsUrl": "https://github.com/RaYYeR220/frisket#readme",
+      "demoUrl": "https://frisket.vercel.app",
+      "creator": {
+        "name": "rayyer",
+        "url": "https://github.com/RaYYeR220"
+      },
+      "license": "MIT",
+      "network": "Ootle mainnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:2504e25c22fabe7774495f9ce8a56953709afc88",
+      "sourceUpdatedAt": "2026-11-30T23:34:44.904Z",
+      "lastAttemptAt": "2026-12-01T14:19:45.858074+00:00",
+      "lastCheckedAt": "2026-12-01T14:19:45.858074+00:00",
+      "verification": "source-attested",
+      "readiness": "experimental",
+      "tags": [
+        "ecosystem-resources",
+        "frisket"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/74",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://www.reddit.com/r/tari/s/VcCFHt8eeC",
+          "platform": "Reddit",
+          "context": "Creator-shared announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-frisket-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-frisket-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "87a1d3013b4a4a53fce66e10fc511037d3a35ba8718c2d9d858aed7f0c1b5e6e"
     }
   ],
   "opportunities": [
