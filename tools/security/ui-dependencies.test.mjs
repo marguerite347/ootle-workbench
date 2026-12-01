@@ -9,6 +9,22 @@ const React = require('react')
 const { renderToStaticMarkup } = require('react-dom/server')
 const ts = require('typescript')
 
+test('popup text sanitization preserves formatting while removing executable markup', () => {
+  const { JSDOM } = require('jsdom')
+  const window = new JSDOM('').window
+  try {
+    const sanitize = require('dompurify')(window).sanitize
+    assert.equal(sanitize('<b>Review</b><img src="x" onerror="alert(1)"><script>alert(1)</script>'), '<b>Review</b><img src="x">')
+    assert.equal(sanitize('<a href="javascript:alert(1)">Read</a>'), '<a>Read</a>')
+  } finally { window.close() }
+})
+
+test('router preserves normal resource navigation and bounds optional path expansion', () => {
+  const { matchPath } = require('react-router-dom')
+  assert.equal(matchPath('/resource/:id', '/resource/frisket').params.id, 'frisket')
+  assert.throws(() => matchPath('/' + Array(13).fill(':optional?').join('/'), '/'))
+})
+
 function loadStatusComponent(name) {
   const source = fs.readFileSync(new URL(`../../libs/remix-ui/statusbar/src/lib/components/${name}.tsx`, import.meta.url), 'utf8')
   const code = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.React, esModuleInterop: true } }).outputText

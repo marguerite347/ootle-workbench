@@ -8,6 +8,29 @@ import os from 'node:os'
 import path from 'node:path'
 const require = createRequire(import.meta.url)
 
+test('WebSocket transport preserves a local text and binary round trip', { timeout: 5000 }, async () => {
+  const { once } = require('node:events')
+  const { WebSocket, WebSocketServer } = require('ws')
+  const server = new WebSocketServer({ host: '127.0.0.1', port: 0 })
+  await once(server, 'listening')
+  server.on('connection', socket => socket.on('message', (data, isBinary) => socket.send(data, { binary: isBinary })))
+  const client = new WebSocket(`ws://127.0.0.1:${server.address().port}`)
+  try {
+    await once(client, 'open')
+    for (const value of ['local-workspace-message', Buffer.from([0, 1, 254, 255])]) {
+      const response = once(client, 'message')
+      client.send(value)
+      const [received, binary] = await response
+      assert.deepEqual(received, Buffer.from(value))
+      assert.equal(binary, Buffer.isBuffer(value))
+    }
+  } finally {
+    client.terminate()
+    for (const socket of server.clients) socket.terminate()
+    await new Promise(resolve => server.close(resolve))
+  }
+})
+
 test('Desktop Git declaration resolves through its own lockfile', () => {
   const { parse } = require('@yarnpkg/lockfile')
   const read = relative => fs.readFileSync(new URL(`../../${relative}`, import.meta.url), 'utf8')
