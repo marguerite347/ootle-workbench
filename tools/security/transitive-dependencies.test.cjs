@@ -90,3 +90,52 @@ test('Forge certificates and signatures retain expected verification behavior', 
   assert.equal(ed.verify({ message: 'ootle fixture', encoding: 'utf8', signature, publicKey: pair.publicKey }), true)
   assert.equal(ed.verify({ message: 'changed fixture', encoding: 'utf8', signature, publicKey: pair.publicKey }), false)
 })
+
+test('Faye transport echoes modern WebSocket messages through both maintained ws consumers', { timeout: 10000 }, async () => {
+  const { createRequire } = require('node:module')
+  const fromProviders = createRequire(require.resolve('@ethersproject/providers'))
+  const Faye = require('faye-websocket')
+  const server = http.createServer()
+  const sockets = new Set()
+  server.on('connection', socket => { sockets.add(socket); socket.on('close', () => sockets.delete(socket)) })
+  server.on('upgrade', (request, socket, head) => {
+    const connection = new Faye(request, socket, head)
+    connection.on('message', message => connection.send(message.data))
+  })
+  try {
+    await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+    for (const Client of [require('ws'), fromProviders('ws')]) {
+      await new Promise((resolve, reject) => {
+        const client = new Client(`ws://127.0.0.1:${server.address().port}`)
+        client.once('error', reject)
+        client.once('open', () => client.send('workbench transport fixture'))
+        client.once('message', data => {
+          try { assert.equal(data.toString(), 'workbench transport fixture') } catch (error) { client.terminate(); reject(error); return }
+          client.close()
+        })
+        client.once('close', resolve)
+      })
+    }
+  } finally {
+    for (const socket of sockets) socket.destroy()
+    await new Promise(resolve => server.close(resolve))
+  }
+})
+
+test('Terser omits original source text unless sources are explicitly requested', async () => {
+  const map = { version: 3, sources: ['private-input.ts'], names: [], mappings: 'AAAA', sourcesContent: ['const originalSourceMarker = 42;'] }
+  const result = await require('terser').minify('console.log(42)', { sourceMap: { content: map, includeSources: false } })
+  const output = JSON.parse(result.map)
+  assert.deepEqual(output.sources, ['private-input.ts'])
+  assert.ok(!output.sourcesContent || output.sourcesContent.every(value => value == null))
+  assert.ok(!result.map.includes('originalSourceMarker'))
+})
+
+test('Mocha matcher escapes literal wildcard characters without widening the selection', () => {
+  const { createRequire } = require('node:module')
+  const matcher = createRequire(require.resolve('mocha'))('minimatch')
+  const name = 'literal[*]?.test.js'
+  const pattern = matcher.escape(name)
+  assert.equal(matcher.minimatch(name, pattern), true)
+  assert.equal(matcher.minimatch('literal[a]b.test.js', pattern), false)
+})

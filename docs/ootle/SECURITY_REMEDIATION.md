@@ -125,3 +125,13 @@ The Vercel CLI's native keyring migration stalled on this Mac. Reusing the exist
 ## November 2 standalone example audit correction
 
 The downloadable `examples/ootle-counter-remix` lockfile still used memmap2 0.6.2 through shared-buffer, despite the canonical starter having its parent repair. This scope was missed by the embedded-starter parity check. The example now carries the reviewed shared-buffer manifest patch and memmap2 0.9.12, with upstream licenses preserved. CI runs the example’s three engine tests and release WASM build separately. The Rust audit gate now rejects unsound warnings as well as vulnerabilities; an audit with zero vulnerabilities alone is insufficient. Unmaintained advisories remain printed and require separate assessment.
+
+## December 2 dependency fixes
+
+The current advisory inventory identified additional vulnerable build and development paths. Update the existing scoped resolutions to glob 14.0.7, minimatch 11.0.10, node-forge 1.4.4, http-proxy-middleware 2.0.12, Terser 5.51.4, ws 7.5.14 and websocket-driver 0.8.3. Preserve the separately maintained ws 8.23.1 consumers and the older minimatch API lines used by legacy callers. Lifecycle-disabled installation preserves those boundaries.
+
+The WebSocket driver changes disable obsolete draft-75/76 protocols by default. A local Faye echo test exercises current RFC6455 clients through both maintained ws versions. Additional regressions check literal wildcard escaping and prevent input source text leaking into a Terser map when sources were not requested. Existing compiler, watcher, redirect and Forge tests pass: 13 focused checks in total. Full merged CI and production acceptance remain recorded in the daily release handoff.
+
+Tar 7.5.24 fixes the non-finite PAX size issue, but does not clear the remaining tar advisories. Tar 8.0.5 requires a coordinated consumer migration: version 8 removes Node streams and callback APIs, replaces `sync` options with separate functions, and changes extraction to take `input` or `file`. The current Pacote fetcher expects `tar.x()` to return a Node stream, and its directory packer uses the streaming `tar.c()` API. Do not force tar 8 beneath those consumers. Track a compatible Pacote/node-gyp/npm migration and validate archive creation and extraction using isolated synthetic fixtures before adopting it. This does not authorize processing community archives.
+
+Other retained Nx, webpack development-server, Effect, Zod, elliptic, extraction and decoding migrations remain visible in the advisory inventory. A successful static build is not a claim that every remaining advisory is resolved or that a vulnerable API is reached in production.
