@@ -8,6 +8,50 @@ import os from 'node:os'
 import path from 'node:path'
 const require = createRequire(import.meta.url)
 
+test('HTTP client keeps JSON requests and rejects invalid URLs before sending', async () => {
+  const axios = require('axios')
+  const requests = []
+  const server = http.createServer((req, res) => {
+    requests.push(req.url)
+    res.setHeader('Content-Type', 'application/json')
+    res.end(JSON.stringify({ source: 'local fixture' }))
+  })
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+  try {
+    const response = await axios.get(`http://127.0.0.1:${server.address().port}/source`, { params: { page: 2 }, proxy: false })
+    assert.deepEqual(response.data, { source: 'local fixture' })
+    await assert.rejects(axios.get(null), error => error.code === 'ERR_INVALID_URL')
+    assert.deepEqual(requests, ['/source?page=2'])
+  } finally {
+    server.closeAllConnections()
+    await new Promise(resolve => server.close(resolve))
+  }
+})
+
+test('GitHub client preserves the branch pagination contract used by the Git provider', async () => {
+  const { Octokit } = await import('octokit')
+  const requests = []
+  const octokit = new Octokit({
+    retry: { enabled: false },
+    request: { fetch: async (url, options) => {
+      requests.push({ url: String(url), method: options.method })
+      return new Response(JSON.stringify([{ name: 'main', commit: { sha: 'a'.repeat(40) } }]), {
+        status: 200, headers: { 'Content-Type': 'application/json' }
+      })
+    } }
+  })
+  const response = await octokit.request('GET /repos/{owner}/{repo}/branches{?protected,per_page,page}', {
+    owner: 'fixture', repo: 'local', per_page: 20, page: 2
+  })
+  assert.equal(response.data[0].name, 'main')
+  assert.equal(requests.length, 1)
+  assert.equal(requests[0].method, 'GET')
+  const url = new URL(requests[0].url)
+  assert.equal(url.origin, 'https://api.github.com')
+  assert.equal(url.pathname, '/repos/fixture/local/branches')
+  assert.deepEqual(Object.fromEntries(url.searchParams), { per_page: '20', page: '2' })
+})
+
 test('WebSocket transport preserves a local text and binary round trip', { timeout: 5000 }, async () => {
   const { once } = require('node:events')
   const { WebSocket, WebSocketServer } = require('ws')
