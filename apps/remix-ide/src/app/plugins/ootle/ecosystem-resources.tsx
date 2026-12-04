@@ -11,7 +11,7 @@ function recordingLabel(source: string) {
 export function EcosystemResources() {
   const [query, setQuery] = useState('')
   const records = catalog.records.filter(record => `${record.title} ${record.group} ${record.summary}`.toLowerCase().includes(query.toLowerCase()))
-  const opportunities = catalog.opportunities.filter(item => (item.results || !item.expiresAt || Date.now() < Date.parse(item.expiresAt)) && `${item.title} ${item.summary}`.toLowerCase().includes(query.toLowerCase()))
+  const opportunities = catalog.opportunities.filter(item => (item.results || item.status === 'Closed · Judging pending' || !item.expiresAt || Date.now() < Date.parse(item.expiresAt)) && `${item.title} ${item.summary}`.toLowerCase().includes(query.toLowerCase()))
   return <section id="ecosystem-resources" aria-labelledby="ecosystem-resources-title">
     <h2 id="ecosystem-resources-title">Builder resources</h2>
     <p className="ootle-note">Explore guides, language SDKs, testnet tools and reusable templates.</p>

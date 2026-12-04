@@ -7960,6 +7960,53 @@
         "source": "Docs walkthrough"
       },
       "sourceContentSha256": "87a1d3013b4a4a53fce66e10fc511037d3a35ba8718c2d9d858aed7f0c1b5e6e"
+    },
+    {
+      "id": "tari:component:shard-shift",
+      "key": "shard-shift",
+      "type": "component",
+      "ecosystem": "tari",
+      "group": "Community projects",
+      "title": "Shard Shift",
+      "summary": "A mobile-first puzzle prototype with four sectors, collectible energy shards, hazards, and touch or keyboard controls. The creator explicitly describes a standalone browser game without Ootle contracts, Tari assets or on-chain gameplay. December 4, 2026: the creator post, public README and hosted page text were reviewed. The source recording shows the creator announcement with scripts and downloads disabled. The game was not executed; the creator’s automated-test claim was not rerun. No repository license was identified in the available metadata.",
+      "status": "Browser game prototype · Off-chain",
+      "cardStatus": "Browser game · Off-chain",
+      "cardSummary": "Collect energy shards, avoid hazards and reach each beacon in a four-sector browser puzzle with touch and keyboard controls.",
+      "sourceUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+      "repoUrl": "https://github.com/idzaer1234-crypto/shard-shift",
+      "docsUrl": "https://github.com/idzaer1234-crypto/shard-shift#readme",
+      "demoUrl": "https://idzaer1234-crypto.github.io/shard-shift/",
+      "creator": {
+        "name": "Phathai",
+        "url": "https://community.tari.com/u/Phathai"
+      },
+      "license": null,
+      "network": "Off-chain; no Tari or Ootle integration",
+      "platform": "Browser · Touch and keyboard",
+      "upstreamRevision": "4736d65ee5ed47ef6a50b847c1e84f37f384e7ef",
+      "sourceUpdatedAt": "2026-12-03T15:18:41.470Z",
+      "lastAttemptAt": "2026-12-04T14:20:22.209871+00:00",
+      "lastCheckedAt": "2026-12-04T14:20:22.209871+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "shard-shift",
+        "game"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-shard-shift-20261204.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-shard-shift-20261204.jpg",
+        "source": "Announcement"
+      },
+      "sourceContentSha256": "d6e4cca7c98694b2cb607af01aea4e9cfd3dd914dedb4fc953ec85d1ecbc9d56"
     }
   ],
   "opportunities": [
@@ -8182,6 +8229,62 @@
           "url": "https://x.com/DNodeCapital/status/2125898046093283756",
           "platform": "X",
           "context": "Montage linked by organizer"
+        }
+      ]
+    },
+    {
+      "id": "multisignature-call",
+      "title": "Multisignature wallet contributor call",
+      "sourceUrl": "https://community.tari.com/t/multisignature-wallets/841/1",
+      "publishedAt": "2026-12-04T01:08:22.424Z",
+      "summary": "December 4, 2026: Fox invited developers to lead or contribute to a multisignature wallet implementation, and invited non-developers to share wallet use cases and product ideas. The immediate need is Tari L1; Ootle L2 support is also desirable but less urgent. blackwolfsa offered implementation guidance. This is a contributor call, not an announcement of a shipped multisignature wallet. The original post states no deadline or prize. The recording is a public announcement walkthrough with scripts and downloads disabled.",
+      "cardSummary": "Help shape a Tari L1 multisignature wallet by contributing implementation work, product ideas and real use cases.",
+      "cardStatus": "Contributor call · Tari L1",
+      "expiresAt": null,
+      "status": "Open contributor call",
+      "creator": {
+        "name": "Fox"
+      },
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-multisignature-call-20261204.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-multisignature-call-20261204.jpg",
+        "source": "Announcement"
+      },
+      "lastAttemptAt": "2026-12-04T14:20:22.209871+00:00",
+      "lastCheckedAt": "2026-12-04T14:20:22.209871+00:00",
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/multisignature-wallets/841/1",
+          "platform": "Tari Community forum",
+          "context": "Original contributor call"
+        }
+      ]
+    },
+    {
+      "id": "post-quantum-call",
+      "title": "Post-quantum migration contributor call",
+      "sourceUrl": "https://community.tari.com/t/post-quantum-migration/842/1",
+      "publishedAt": "2026-12-04T01:21:51.043Z",
+      "summary": "December 4, 2026: Fox requested volunteers to identify required changes across Tari L1 and Ootle L2, estimate protocol and resource impacts, contribute implementation work, and help audit and test before mainnet. This is a research and development call; it does not establish deployed post-quantum support. The original announcement states no deadline or prize. The recording shows that public announcement with scripts and downloads disabled.",
+      "cardSummary": "Contribute research, implementation and testing to Tari’s proposed post-quantum migration across L1 and Ootle L2.",
+      "cardStatus": "Contributor call · Research",
+      "expiresAt": null,
+      "status": "Open contributor call",
+      "creator": {
+        "name": "Fox"
+      },
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-post-quantum-call-20261204.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-post-quantum-call-20261204.jpg",
+        "source": "Announcement"
+      },
+      "lastAttemptAt": "2026-12-04T14:20:22.209871+00:00",
+      "lastCheckedAt": "2026-12-04T14:20:22.209871+00:00",
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/post-quantum-migration/842/1",
+          "platform": "Tari Community forum",
+          "context": "Original contributor call"
         }
       ]
     }
