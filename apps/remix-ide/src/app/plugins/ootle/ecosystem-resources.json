@@ -1996,8 +1996,8 @@
       "ecosystem": "tari-ootle",
       "group": "Templates",
       "title": "Ootle Steam Kit",
-      "summary": "Steam-linked Ootle integration kit with wallet, trading, games and prediction modules. November 5 public guide: Games, Trade and Predict are disabled before Steam sign-in. The site currently watches deliveries and settles holds itself; template-enforced trade escrow is a future destination. On Esmeralda, the site escrow signs the on-chain leg, with in-wallet signing described as planned for mainnet. Stealth hides amounts but not the account; voucher deposits and fees remain public. MIT source revision d54da665 remains unchanged and supports optional wallet-daemon integration and local ledger mode. The October 29 recording remains a Docs walkthrough of the settlement guide, not a completed trade or payment. No Steam login, wallet action or gameplay was performed. November 2 organizer notice records the Esmeralda reset; historical screenshots and footage retain their original dates.",
-      "status": "Alpha · Testnet · Steam account",
+      "summary": "December 4, 2026: The public sbox.trading page now describes a Tari Layer 2 mainnet DApp with a browser wallet, sealed escrow, card battles and predictions. The accessible page text does not identify a current deployed template or transaction, while the retained repository README remains at d54da665. Current network status is unconfirmed; the site claim alone does not establish mainnet deployment. The November 5 guide described Steam sign-in, operator-managed settlement on Esmeralda and in-wallet signing planned for mainnet. That guide also noted that stealth hides amounts, not the account, while voucher deposits and fees remain public. Those are historical observations. MIT source supports optional wallet-daemon integration and local ledger mode. The October 29 recording is an archived Docs walkthrough of that settlement guide, not current mainnet footage or a completed trade. No Steam login, wallet action, third-party code or gameplay was performed.",
+      "status": "Integration kit · Steam account",
       "sourceUrl": "https://community.tari.com/t/october-build-contest-thread-spooky-secrets/396/30",
       "repoUrl": "https://github.com/1igaming/ootle-steam-kit",
       "docsUrl": "https://github.com/1igaming/ootle-steam-kit#readme",
@@ -2007,7 +2007,7 @@
         "url": "https://github.com/1igaming"
       },
       "license": "MIT",
-      "network": "Esmeralda testnet",
+      "network": "Unconfirmed; historical Esmeralda evidence",
       "platform": "Browser · Rust",
       "upstreamRevision": "d54da6654ed0100405e9413cabc3738a418d1b99",
       "sourceUpdatedAt": "2026-10-26T19:06:41.496Z",
@@ -2041,13 +2041,14 @@
           "context": "November 2 testnet reset and template republishing notice"
         }
       ],
-      "cardSummary": "Explore Steam-linked wallet, trading and game modules with private testnet payments and an operator-managed settlement flow.",
-      "cardStatus": "Alpha · Testnet · Steam account",
+      "cardSummary": "Explore Steam-linked wallet, trading, card-game and prediction modules through the integration kit and public project guide.",
+      "cardStatus": "Integration kit · Network unconfirmed · Steam account",
       "preview": {
         "video": "https://ootle-lobby-preview.vercel.app/previews/community/resource-ootle-steam-kit-20261029.mp4",
         "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-ootle-steam-kit-20261029.png",
         "source": "Docs walkthrough"
-      }
+      },
+      "lastAttemptAt": "2026-12-04T14:59:10.488332+00:00"
     },
     {
       "id": "tari-ootle:component:cursed-pumpkin",
@@ -6371,7 +6372,7 @@
       "ecosystem": "tari-ootle",
       "group": "Community projects",
       "title": "Ootle Street: Nights Edition",
-      "summary": "November 23, 2026: The creator describes browser racing with islands, bridges, ghost-mode timing and collisions. The browser demo runs client-side; its displayed escrow balances are not blockchain payment evidence. The README identifies companion Esmeralda template f96acf40ccf1dd2084b89c964a7ed1d2130b3fbb5a5aba2fb264dbb583da4a71 and reports nine engine tests. These results were not rerun; current deployment confirmation remains pending. Review covered the complete submission, README and MIT license metadata. Public app text extraction failed; app availability and operation were not established today. The recording shows the README with page scripts and downloads disabled. No wallet, funds or third-party code was operated. November25: the creator reports a v14 browser update with revised mobile controls, camera look-ahead and an in-game controls guide in the linked follow-up. This is an attributed update, not a new runtime test; the November23 README recording remains a dated source overview. November 28, 2026: In the linked public review comment, Bloqarl reports that a payout component rejecting a deposit could revert the shared cancellation/refund loop. No creator response was visible in the thread at review. This is an unconfirmed reviewer report; the refund path was not executed or independently security-tested.",
+      "summary": "November 23, 2026: The creator describes browser racing with islands, bridges, ghost-mode timing and collisions. The browser demo runs client-side; its displayed escrow balances are not blockchain payment evidence. The README identifies companion Esmeralda template f96acf40ccf1dd2084b89c964a7ed1d2130b3fbb5a5aba2fb264dbb583da4a71 and reports nine engine tests. These results were not rerun; current deployment confirmation remains pending. Review covered the complete submission, README and MIT license metadata. Public app text extraction failed; app availability and operation were not established today. The recording shows the README with page scripts and downloads disabled. No wallet, funds or third-party code was operated. November25: the creator reports a v14 browser update with revised mobile controls, camera look-ahead and an in-game controls guide in the linked follow-up. This is an attributed update, not a new runtime test; the November23 README recording remains a dated source overview. November 28, 2026: In the linked public review comment, Bloqarl reports that a payout component rejecting a deposit could revert the shared cancellation/refund loop. No creator response was visible in the thread at review. This is an unconfirmed reviewer report; the refund path was not executed or independently security-tested. December 4, 2026: The creator has acknowledged the push-refund risk and plans individual pull/claim refunds for a later version. This is a planned correction, not evidence that the deployed template was fixed.",
       "status": "Browser prototype · Testnet companion",
       "cardStatus": "Browser prototype · Testnet companion",
       "cardSummary": "Explore a Miami street-racing prototype with local escrow simulation and a separately described Esmeralda contract.",
@@ -6416,6 +6417,11 @@
           "url": "https://www.reddit.com/r/tari/comments/1y2m4i2/comment/19t2ilz8cvcmc/",
           "platform": "Reddit",
           "context": "Public refund review comment by Bloqarl; read November28"
+        },
+        {
+          "url": "https://www.reddit.com/r/tari/comments/1y2m4i2/comment/19tfoi3untktf/",
+          "platform": "Reddit",
+          "context": "Creator acknowledgment of refund-loop risk; planned pull/claim correction, read December 4"
         }
       ],
       "preview": {
