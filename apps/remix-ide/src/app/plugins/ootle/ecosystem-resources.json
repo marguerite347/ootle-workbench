@@ -3538,7 +3538,7 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "BzMiner",
-      "summary": "December 3, 2026: BzMiner v100.91 adds Pearl/NebHash dual mining, NVIDIA tuning controls and distributed model inference, and fixes dashboard overclock persistence after watchdog restarts or algorithm switches. The current Tari C29 guide specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee. C29 excludes Intel, CPU and macOS. The README contradicts itself about localhost versus all-interface dashboard defaults and explicitly says there is no password; set http_address to 127.0.0.1 to confine controls to the mining machine. The guide still names v100.90 downloads. No miner was acquired or executed, and no open-source license was established for the miner. The recording shows the v100.91 announcement; earlier source links remain retained.",
+      "summary": "December 6, 2026 source review: BzMiner v100.92, published December 4, reports faster Pearl mining on selected NVIDIA data-centre GPUs, restored stock voltage and crossbar settings after faults, faster overclock application and fixes for stale MoneroOcean shares and older-driver voltage locks. These are maintainer-reported changes, not measured results here. The Tari C29 guide now links v100.92 and specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee. C29 excludes Intel, CPU and macOS. The README remains inconsistent about localhost versus all-interface dashboard defaults and says there is no password; use an explicit localhost bind to confine controls. No miner was acquired or executed, and no open-source license was established for the miner. The retained December 3 recording shows the earlier v100.91 announcement, not v100.92 or a running miner.",
       "status": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
       "cardSummary": "Mine Tari with supported graphics cards using a multi-coin miner with hardware monitoring and a configurable dashboard.",
       "cardStatus": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
@@ -3553,8 +3553,8 @@
       "license": null,
       "network": "Tari L1 mainnet",
       "platform": "Windows/Linux · ~10 GB NVIDIA / 8.5 GB AMD VRAM",
-      "upstreamRevision": "v100.91",
-      "sourceUpdatedAt": "2026-12-03T16:24:01Z",
+      "upstreamRevision": "v100.92",
+      "sourceUpdatedAt": "2026-12-04T22:32:12Z",
       "lastCheckedAt": "2026-11-05T01:40:44.933962+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -3583,6 +3583,11 @@
           "url": "https://github.com/bzminer/bzminer/releases/tag/v100.91",
           "platform": "GitHub",
           "context": "BzMiner v100.91 release announcement"
+        },
+        {
+          "url": "https://github.com/bzminer/bzminer/releases/tag/v100.92",
+          "platform": "GitHub",
+          "context": "BzMiner v100.92 release announcement"
         }
       ],
       "preview": {
@@ -3590,7 +3595,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-bzminer-10091-20261203.png",
         "source": "Announcement"
       },
-      "lastAttemptAt": "2026-12-03T16:46:08.007952+00:00"
+      "lastAttemptAt": "2026-12-06T14:35:22.501485+00:00"
     },
     {
       "id": "tari-ootle:learn:official-universe",
@@ -8018,6 +8023,50 @@
         "source": "Announcement"
       },
       "sourceContentSha256": "d6e4cca7c98694b2cb607af01aea4e9cfd3dd914dedb4fc953ec85d1ecbc9d56"
+    },
+    {
+      "id": "tari:component:owlswap",
+      "key": "owlswap",
+      "type": "component",
+      "ecosystem": "tari",
+      "group": "Community projects",
+      "title": "OwlSwap",
+      "summary": "December 6, 2026: OwlSwapDEX announced a route from Tari L1 XTM through the Tari bridge to Ethereum wXTM and then USDT. The public site text describes its Tari bridge and wallet-signed swaps. Route execution, quotes, fees, custody and security are creator claims, not transaction tests. This is a Tari L1 and Ethereum resource; it does not establish Ootle support. Wallet approvals and transactions spend real funds. No public source repository or license was established from these sources. The recording is a genuine walkthrough of the creator announcement with scripts and downloads disabled; no wallet was connected.",
+      "status": "Tari L1 · Wallet required · Transactions spend funds",
+      "cardStatus": "Tari L1 · Wallet required · Transactions spend funds",
+      "cardSummary": "Explore an XTM-to-USDT route combining the Tari bridge to Ethereum with token swaps from a connected wallet.",
+      "sourceUrl": "https://community.tari.com/t/844/1",
+      "demoUrl": "https://owlswap.app",
+      "creator": {
+        "name": "OwlSwapDEX",
+        "url": "https://community.tari.com/u/OwlSwapDEX"
+      },
+      "license": null,
+      "network": "Tari L1 XTM and Ethereum wXTM; no Ootle deployment established",
+      "platform": "Browser · Wallet required",
+      "upstreamRevision": "forum-post:2683",
+      "sourceUpdatedAt": "2026-12-04T21:15:00.297Z",
+      "lastAttemptAt": "2026-12-06T14:41:06.440008+00:00",
+      "lastCheckedAt": "2026-12-06T14:41:06.440008+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "owlswap",
+        "bridge"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/844/1",
+          "platform": "Tari Community forum",
+          "context": "Original team announcement"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-owlswap-20261206.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-owlswap-20261206.jpg",
+        "source": "Announcement"
+      }
     }
   ],
   "opportunities": [
