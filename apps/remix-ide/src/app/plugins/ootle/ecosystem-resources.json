@@ -1870,8 +1870,8 @@
       "ecosystem": "tari-ootle",
       "group": "Templates",
       "title": "Grave Robber",
-      "summary": "Browser sandbox pairing a 2D catacomb explorer with a crypt-riddle ledger. November 5 review: the public page loads with a demo address, four sample crypts and a simulated balance; the Crypt Ledger and privacy explanation remain reachable. MIT source revision a20bccb is unchanged with no published releases. Creator documentation describes a separate Sapient wallet flow, but this review did not connect a wallet, create a crypt or claim a bounty. The retained October recording demonstrates the sandbox only. The original Reddit announcement remains removed by Reddit filters; its permalink, creator forum submissions and earlier evidence are preserved.",
-      "status": "Sandbox game · Testnet prototype",
+      "summary": "December 6, 2026: Current hosted text describes a catacomb riddle game and claims Ootle mainnet, but also instructs depositing testnet TARI. README at 0d0a3474e407ded34ba7c2ba797d8730553f4f19 describes a sandbox simulator and Sapient wallet flow. The creator-linked November14 receipt 7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23 is a committed mainnet stealth transfer (network byte0), with zero application instructions and events; it does not independently establish the game’s deployment or hashlock behavior. Network classification remains unconfirmed. Wallet actions and deposits may spend funds. MIT source, no published releases. The current clip is a README walkthrough with scripts and downloads disabled. Earlier October sandbox footage remains in the capture history and is not evidence of the current wallet path. No wallet, deposit, claim or third-party code was operated.",
+      "status": "Browser game · Sandbox mode",
       "sourceUrl": "https://community.tari.com/t/october-build-contest-thread-spooky-secrets/396/18",
       "repoUrl": "https://github.com/grzdev/grave-robber",
       "docsUrl": "https://github.com/grzdev/grave-robber#readme",
@@ -1881,9 +1881,9 @@
         "url": "https://github.com/grzdev"
       },
       "license": "MIT",
-      "network": "Esmeralda testnet",
+      "network": "Unconfirmed: creator mainnet claim conflicts with current testnet instructions",
       "platform": "Browser · TypeScript",
-      "upstreamRevision": "a20bccb14085b9bbd6c6a1c89dcbffd6b7f34599",
+      "upstreamRevision": "0d0a3474e407ded34ba7c2ba797d8730553f4f19",
       "sourceUpdatedAt": "2026-10-23T19:24:42.018Z",
       "lastCheckedAt": "2026-10-24T14:20:27.964705+00:00",
       "verification": "source-attested",
@@ -1918,15 +1918,28 @@
           "url": "https://community.tari.com/t/october-build-contest-thread-spooky-secrets/396/44",
           "platform": "Tari Community forum",
           "context": "November 2 testnet reset and template republishing notice"
+        },
+        {
+          "url": "https://community.tari.com/t/521/4",
+          "platform": "Creator mainnet announcement"
+        },
+        {
+          "url": "https://community.tari.com/t/521/15",
+          "platform": "Creator receipt update"
+        },
+        {
+          "url": "https://explorer.tari.mw/tx/7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23",
+          "platform": "Mainnet transfer receipt"
         }
       ],
-      "cardSummary": "Explore candlelit catacombs and inspect crypt riddles in a browser sandbox with a simulated bounty ledger.",
-      "cardStatus": "Sandbox game · Testnet prototype",
+      "cardSummary": "Explore a catacomb game pairing riddle bounties with a sandbox mode and a Sapient wallet flow.",
+      "cardStatus": "Browser game · Sandbox mode",
       "preview": {
-        "video": "https://ootle-lobby-preview.vercel.app/previews/community/resource-grave-robber-20261024.mp4",
-        "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-grave-robber-20261024.png",
-        "source": "App demo"
-      }
+        "video": "https://lobby.tari.com/previews/community/resource-grave-robber-20261206.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-grave-robber-20261206.jpg",
+        "source": "Docs walkthrough"
+      },
+      "lastAttemptAt": "2026-12-06T15:27:33.211619+00:00"
     },
     {
       "id": "tari-ootle:component:arkimals",
@@ -8066,6 +8079,51 @@
         "video": "https://lobby.tari.com/previews/community/resource-owlswap-20261206.mp4",
         "image": "https://lobby.tari.com/previews/community/resource-owlswap-20261206.jpg",
         "source": "Announcement"
+      }
+    },
+    {
+      "id": "tari-ootle:component:tari-pq-lab",
+      "key": "tari-pq-lab",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Tari PQ Lab",
+      "summary": "December 6, 2026: ivan shared mcg978’s Tari PQ Lab, signature-size and timing experiments plus hybrid-kernel and Ootle authorization prototypes. README and fork-change notes at 0253c6f47861670610b71ba8d85154b37eb83dc8 describe draft RFC-0206 and separate pq-migration branches for Tari L1 and Ootle. Activation is explicitly unscheduled; no public mainnet or testnet deployment is established. Benchmark, test and audit results are the author’s reports. The source notes that Pedersen commitments and Bulletproofs+ remain ECC-dependent, with several script, key-recovery and commitment mechanisms still prototypes or awaiting fork integration. This listing does not establish quantum protection for deployed Tari networks. No explicit repository license was found. The clip is a genuine README walkthrough with scripts and downloads disabled; no repository was cloned or executed.",
+      "status": "Source code · Research prototype",
+      "cardStatus": "Source code · Research prototype",
+      "cardSummary": "Explore hybrid-signature prototypes and migration-cost experiments for Tari L1 and Ootle, with source and a draft proposal.",
+      "sourceUrl": "https://community.tari.com/t/842/12",
+      "repoUrl": "https://github.com/mcg978/tari-pq-lab",
+      "creator": {
+        "name": "ivan / mcg978",
+        "url": "https://community.tari.com/u/ivan"
+      },
+      "license": null,
+      "network": "Research prototype; activation unscheduled; deployed network unconfirmed",
+      "platform": "Rust source",
+      "upstreamRevision": "0253c6f47861670610b71ba8d85154b37eb83dc8",
+      "sourceUpdatedAt": "2026-12-06T00:53:36.340Z",
+      "lastAttemptAt": "2026-12-06T15:19:59.617157+00:00",
+      "lastCheckedAt": "2026-12-06T15:19:59.617157+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "post-quantum",
+        "research",
+        "rust"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/842/12",
+          "platform": "Tari Community forum",
+          "context": "Creator shares source lab and proposed fork changes"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-tari-pq-lab-20261206.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-tari-pq-lab-20261206.jpg",
+        "source": "Docs walkthrough"
       }
     }
   ],
