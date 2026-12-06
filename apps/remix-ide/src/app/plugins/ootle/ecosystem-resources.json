@@ -8067,6 +8067,51 @@
         "image": "https://lobby.tari.com/previews/community/resource-owlswap-20261206.jpg",
         "source": "Announcement"
       }
+    },
+    {
+      "id": "tari-ootle:component:tari-pq-lab",
+      "key": "tari-pq-lab",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Tari PQ Lab",
+      "summary": "December 6, 2026: ivan shared mcg978’s Tari PQ Lab, signature-size and timing experiments plus hybrid-kernel and Ootle authorization prototypes. README and fork-change notes at 0253c6f47861670610b71ba8d85154b37eb83dc8 describe draft RFC-0206 and separate pq-migration branches for Tari L1 and Ootle. Activation is explicitly unscheduled; no public mainnet or testnet deployment is established. Benchmark, test and audit results are the author’s reports. The source notes that Pedersen commitments and Bulletproofs+ remain ECC-dependent, with several script, key-recovery and commitment mechanisms still prototypes or awaiting fork integration. This listing does not establish quantum protection for deployed Tari networks. No explicit repository license was found. The clip is a genuine README walkthrough with scripts and downloads disabled; no repository was cloned or executed.",
+      "status": "Source code · Research prototype",
+      "cardStatus": "Source code · Research prototype",
+      "cardSummary": "Explore hybrid-signature prototypes and migration-cost experiments for Tari L1 and Ootle, with source and a draft proposal.",
+      "sourceUrl": "https://community.tari.com/t/842/12",
+      "repoUrl": "https://github.com/mcg978/tari-pq-lab",
+      "creator": {
+        "name": "ivan / mcg978",
+        "url": "https://community.tari.com/u/ivan"
+      },
+      "license": null,
+      "network": "Research prototype; activation unscheduled; deployed network unconfirmed",
+      "platform": "Rust source",
+      "upstreamRevision": "0253c6f47861670610b71ba8d85154b37eb83dc8",
+      "sourceUpdatedAt": "2026-12-06T00:53:36.340Z",
+      "lastAttemptAt": "2026-12-06T15:19:59.617157+00:00",
+      "lastCheckedAt": "2026-12-06T15:19:59.617157+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "post-quantum",
+        "research",
+        "rust"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/842/12",
+          "platform": "Tari Community forum",
+          "context": "Creator shares source lab and proposed fork changes"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-tari-pq-lab-20261206.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-tari-pq-lab-20261206.jpg",
+        "source": "Docs walkthrough"
+      }
     }
   ],
   "opportunities": [
