@@ -3551,7 +3551,7 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "BzMiner",
-      "summary": "December 6, 2026 source review: BzMiner v100.92, published December 4, reports faster Pearl mining on selected NVIDIA data-centre GPUs, restored stock voltage and crossbar settings after faults, faster overclock application and fixes for stale MoneroOcean shares and older-driver voltage locks. These are maintainer-reported changes, not measured results here. The Tari C29 guide now links v100.92 and specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee. C29 excludes Intel, CPU and macOS. The README remains inconsistent about localhost versus all-interface dashboard defaults and says there is no password; use an explicit localhost bind to confine controls. No miner was acquired or executed, and no open-source license was established for the miner. The retained December 3 recording shows the earlier v100.91 announcement, not v100.92 or a running miner.",
+      "summary": "December 7, 2026 source review: BzMiner v100.93 reports a fix for MoneroOcean measuring Tari C29 before tuning finished; the README says older cached C29 rates are remeasured after updating. It also reports fewer lost shares during development-fee switches, faster Windows multi-GPU startup and improvements to other algorithms. These are maintainer-reported changes, not measured results here. The current C29 guide links v100.93 and specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee. C29 excludes Intel, CPU and macOS; expanded Verus GPU support does not change that restriction. The README remains inconsistent about localhost versus all-interface dashboard defaults and says there is no password; use an explicit localhost bind to confine controls. No miner was acquired or executed, and no open-source license was established for the miner. The retained December 3 recording shows the earlier v100.91 announcement, not v100.93 or a running miner.",
       "status": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
       "cardSummary": "Mine Tari with supported graphics cards using a multi-coin miner with hardware monitoring and a configurable dashboard.",
       "cardStatus": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
@@ -3566,8 +3566,8 @@
       "license": null,
       "network": "Tari L1 mainnet",
       "platform": "Windows/Linux · ~10 GB NVIDIA / 8.5 GB AMD VRAM",
-      "upstreamRevision": "v100.92",
-      "sourceUpdatedAt": "2026-12-04T22:32:12Z",
+      "upstreamRevision": "v100.93",
+      "sourceUpdatedAt": "2026-12-07T01:24:17Z",
       "lastCheckedAt": "2026-11-05T01:40:44.933962+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -3601,6 +3601,11 @@
           "url": "https://github.com/bzminer/bzminer/releases/tag/v100.92",
           "platform": "GitHub",
           "context": "BzMiner v100.92 release announcement"
+        },
+        {
+          "url": "https://github.com/bzminer/bzminer/releases/tag/v100.93",
+          "platform": "GitHub",
+          "context": "BzMiner v100.93 release announcement"
         }
       ],
       "preview": {
@@ -3608,7 +3613,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-bzminer-10091-20261203.png",
         "source": "Announcement"
       },
-      "lastAttemptAt": "2026-12-06T14:35:22.501485+00:00"
+      "lastAttemptAt": "2026-12-07T14:07:08.388819+00:00"
     },
     {
       "id": "tari-ootle:learn:official-universe",
@@ -3617,23 +3622,23 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "Tari Universe",
-      "summary": "Official desktop mining application and companion wallet. Release v1.6.20, published October 29, 2026, fixes non-text payment IDs and bundles Minotari v0.5.2. The release says oversized payment IDs are refused before reserving funds and history reflects the ID actually sent. v1.6.18 introduced the embedded wallet and Ootle Esmeralda testnet wallet; its NVIDIA TARI Miner integration supports one GPU, and Linux Flatpak requires manual updates. November 2 review covered the public README and complete v1.6.18–v1.6.20 release notes. The recording is an announcement walkthrough of v1.6.20, not a demonstrated wallet or mining session. Earlier source footage and official social announcements are retained in the discovery trail.",
-      "status": "Desktop app · Ootle wallet: testnet",
+      "summary": "Official desktop mining application and companion wallet. Current stable v1.6.23, published November 10, 2026, bundles L2 wallet 0.54.0 from tari-ootle v0.52.0 and adds a local claim-fee cap. The v1.6.21 release introduced MainNet Ootle wallet support with per-network indexers, AMD miner-device detection, Minotari v0.6.0, payment-ID validation and PIN/binary-check protections; v1.6.22 improved wallet startup and Windows GPU firewall handling. These are release-note claims, not wallet or mining tests. Linux is community-supported; Flatpak updates remain manual. The December 7 recording shows the v1.6.23 release announcement with scripts and downloads disabled. December 7, 2026: the Minotari team announced bridge maintenance starting this afternoon UTC, expected to last no longer than 48 hours. It says new transactions will not be accepted during maintenance and earlier submissions will be completed. The notice does not give an exact start time or confirm that the bridge is already offline; follow the linked organizer thread for reopening.",
+      "status": "Desktop app · Bridge maintenance announced Dec 7",
       "cardSummary": "Mine Tari on your desktop with a visual interface, integrated wallet and Ootle balance view.",
-      "cardStatus": "Desktop app · Ootle wallet: testnet",
+      "cardStatus": "Desktop app · Bridge maintenance announced Dec 7",
       "sourceUrl": "https://github.com/tari-project/universe",
       "repoUrl": "https://github.com/tari-project/universe",
-      "docsUrl": "https://github.com/tari-project/universe/releases/tag/v1.6.20",
+      "docsUrl": "https://github.com/tari-project/universe/releases/tag/v1.6.23",
       "demoUrl": null,
       "creator": {
         "name": "Tari contributors",
         "url": "https://github.com/tari-project"
       },
       "license": null,
-      "network": "Tari L1 mainnet; Ootle wallet Esmeralda testnet",
+      "network": "Tari L1 mainnet; Ootle MainNet support in release v1.6.21 and later",
       "platform": "Windows / macOS / Linux",
-      "upstreamRevision": "v1.6.20",
-      "sourceUpdatedAt": "2026-10-29T23:20:26Z",
+      "upstreamRevision": "v1.6.23",
+      "sourceUpdatedAt": "2026-11-10T12:27:35Z",
       "lastCheckedAt": "2026-11-02T19:48:15.922Z",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -3682,13 +3687,29 @@
           "url": "https://www.youtube.com/watch?v=1PeZwRiqKa0",
           "platform": "YouTube",
           "context": "4:57: Historical 1.6.18 release preparation; current 1.6.20 availability reviewed separately."
+        },
+        {
+          "url": "https://github.com/tari-project/universe/releases/tag/v1.6.23",
+          "platform": "GitHub release",
+          "context": "Current stable release v1.6.23"
+        },
+        {
+          "url": "https://github.com/tari-project/universe/releases/tag/v1.6.21",
+          "platform": "GitHub release",
+          "context": "Ootle MainNet wallet support and mining changes"
+        },
+        {
+          "url": "https://community.tari.com/t/853/1",
+          "platform": "Tari Community forum",
+          "context": "Minotari bridge scheduled maintenance announcement, December 7"
         }
       ],
       "preview": {
-        "video": "https://ootle-lobby-preview.vercel.app/previews/community/resource-official-universe-20261102-3547274cd7.mp4",
-        "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-official-universe-20261102-3547274cd7.png",
-        "source": "Announcement walkthrough — public release notes; no wallet execution."
-      }
+        "video": "https://lobby.tari.com/previews/community/resource-official-universe-20261207.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-official-universe-20261207.jpg",
+        "source": "Announcement"
+      },
+      "lastAttemptAt": "2026-12-07T14:07:08.388819+00:00"
     },
     {
       "id": "tari-ootle:learn:cw-tari-wallet",
@@ -8044,9 +8065,9 @@
       "ecosystem": "tari",
       "group": "Community projects",
       "title": "OwlSwap",
-      "summary": "December 6, 2026: OwlSwapDEX announced a route from Tari L1 XTM through the Tari bridge to Ethereum wXTM and then USDT. The public site text describes its Tari bridge and wallet-signed swaps. Route execution, quotes, fees, custody and security are creator claims, not transaction tests. This is a Tari L1 and Ethereum resource; it does not establish Ootle support. Wallet approvals and transactions spend real funds. No public source repository or license was established from these sources. The recording is a genuine walkthrough of the creator announcement with scripts and downloads disabled; no wallet was connected.",
-      "status": "Tari L1 · Wallet required · Transactions spend funds",
-      "cardStatus": "Tari L1 · Wallet required · Transactions spend funds",
+      "summary": "December 6, 2026: OwlSwapDEX announced a route from Tari L1 XTM through the Tari bridge to Ethereum wXTM and then USDT. The public site text describes its Tari bridge and wallet-signed swaps. Route execution, quotes, fees, custody and security are creator claims, not transaction tests. This is a Tari L1 and Ethereum resource; it does not establish Ootle support. Wallet approvals and transactions spend real funds. No public source repository or license was established from these sources. The recording is a genuine walkthrough of the creator announcement with scripts and downloads disabled; no wallet was connected. December 7, 2026: the Minotari team announced bridge maintenance starting this afternoon UTC, expected to last no longer than 48 hours. It says new transactions will not be accepted during maintenance and earlier submissions will be completed. The notice does not give an exact start time or confirm that the bridge is already offline; follow the linked organizer thread for reopening. The notice concerns the Minotari bridge; it does not establish that all OwlSwap services are unavailable.",
+      "status": "Tari L1 · Bridge notice Dec 7 · Wallet required · Real funds",
+      "cardStatus": "Tari L1 · Bridge notice Dec 7 · Wallet required · Real funds",
       "cardSummary": "Explore an XTM-to-USDT route combining the Tari bridge to Ethereum with token swaps from a connected wallet.",
       "sourceUrl": "https://community.tari.com/t/844/1",
       "demoUrl": "https://owlswap.app",
@@ -8059,7 +8080,7 @@
       "platform": "Browser · Wallet required",
       "upstreamRevision": "forum-post:2683",
       "sourceUpdatedAt": "2026-12-04T21:15:00.297Z",
-      "lastAttemptAt": "2026-12-06T14:41:06.440008+00:00",
+      "lastAttemptAt": "2026-12-07T14:07:08.388819+00:00",
       "lastCheckedAt": "2026-12-06T14:41:06.440008+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -8073,6 +8094,11 @@
           "url": "https://community.tari.com/t/844/1",
           "platform": "Tari Community forum",
           "context": "Original team announcement"
+        },
+        {
+          "url": "https://community.tari.com/t/853/1",
+          "platform": "Tari Community forum",
+          "context": "Minotari bridge scheduled maintenance notice"
         }
       ],
       "preview": {
