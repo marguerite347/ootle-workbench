@@ -3,6 +3,53 @@
   "reviewedAt": "2026-11-23T14:48:03.487809+00:00",
   "records": [
     {
+      "id": "tari-ootle:component:tari-multisig",
+      "key": "tari-multisig",
+      "type": "component",
+      "ecosystem": "tari",
+      "group": "Developer tools",
+      "title": "Tari Multisig Policy Records",
+      "summary": "Rust source library for canonical multisignature policy records and TariScript construction, shared by Jayanng on December 8, 2026. The source manifest declares v0.1.0 and MIT licensing. The README covers threshold/member-key records, recipient-key and aggregate script forms, height-gated recovery/spend-by branches and exact serialized script-size accounting with tari_script 6.2.0. Enrollment proof verification, deposit creation, signing sessions and wallet scanning belong to separate wallet software. The creator reports 106 tests; this review did not execute them. The README explicitly distinguishes its interpreter tests from Tari consensus or wallet behavior. No releases or separate hosted application were listed in the reviewed repository. The recording is a public README walkthrough with scripts and downloads disabled. This is Tari L1 source tooling, not an Ootle mainnet deployment.",
+      "cardSummary": "Build canonical multisignature policy records and height-gated TariScript branches with a Rust source library for wallet developers.",
+      "cardStatus": "Source library · Tari L1 · Rust",
+      "status": "Source library",
+      "sourceUrl": "https://github.com/Jayanng/tari-multisig",
+      "repoUrl": "https://github.com/Jayanng/tari-multisig",
+      "docsUrl": "https://github.com/Jayanng/tari-multisig#readme",
+      "creator": {
+        "name": "Jayanng / RastaDev",
+        "url": "https://github.com/Jayanng"
+      },
+      "license": "MIT",
+      "network": "Tari L1 source tooling; no Ootle deployment",
+      "platform": "Rust · edition 2024 · tari_script 6.2.0",
+      "upstreamRevision": "47a927b629480f4386212711f885464da4490856",
+      "sourceUpdatedAt": "2026-12-08T05:05:51Z",
+      "lastCheckedAt": "2026-12-08T14:05:32.854765+00:00",
+      "lastAttemptAt": "2026-12-08T14:05:32.854765+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "community",
+        "network-tools"
+      ],
+      "demoUrl": null,
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-tari-multisig-20261208.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-tari-multisig-20261208.png",
+        "source": "Docs walkthrough"
+      },
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/multisignature-wallets/841/10",
+          "platform": "Tari Community forum",
+          "context": "Jayanng shares the Policy Record and multisig script-builder source",
+          "publishedAt": "2026-12-08T07:57:05.565Z"
+        }
+      ]
+    },
+    {
       "id": "tari-ootle:learn:official-agent-docs",
       "key": "official-agent-docs",
       "type": "learn",
