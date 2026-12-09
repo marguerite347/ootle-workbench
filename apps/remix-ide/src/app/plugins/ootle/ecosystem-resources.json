@@ -3851,7 +3851,7 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "Minotari CLI",
-      "summary": "Lightweight command-line wallet and daemon with view-key scanning, account history, SQLite storage and encrypted wallet keys. v0.5.2, published October 29, 2026, fixes sending an address’s embedded payment ID as bytes. Release assets include separate mainnet and Esmeralda builds. The README describes view-only scanning, but its authenticated daemon also exposes operations that can move funds; the scanning description is not a claim that every mode is read-only. The daemon binds to loopback and requires an API token by default. November 2 review covered the full README and release notes. Footage is an announcement walkthrough; no keys, wallet, daemon or transaction was operated.",
+      "summary": "Lightweight command-line wallet and daemon with view-key scanning, account history, SQLite storage and encrypted wallet keys. v0.5.2, published October 29, 2026, fixes sending an address’s embedded payment ID as bytes. Release assets include separate mainnet and Esmeralda builds. The README describes view-only scanning, but its authenticated daemon also exposes operations that can move funds; the scanning description is not a claim that every mode is read-only. The daemon binds to loopback and requires an API token by default. November 2 review covered the full README and release notes. Footage is an announcement walkthrough; no keys, wallet, daemon or transaction was operated. December 9 release-metadata check: v0.6.1, published December 8, is explicitly a prerelease; its notes mention macOS arm64 builds on macos-15. v0.5.2 remains the latest non-prerelease listing. The retained clip covers the older stable announcement. No release artifacts were downloaded or executed.",
       "status": "CLI · v0.5.2",
       "cardSummary": "Scan Tari transactions, inspect balances and manage wallet accounts through a lightweight command-line interface.",
       "cardStatus": "CLI · v0.5.2",
@@ -3886,6 +3886,12 @@
           "url": "https://www.youtube.com/watch?v=1PeZwRiqKa0",
           "platform": "YouTube",
           "context": "4:33: Historical v0.5.1 announcement; current v0.5.2 reviewed separately."
+        },
+        {
+          "url": "https://github.com/tari-project/minotari-cli/releases/tag/v0.6.1",
+          "platform": "GitHub release",
+          "context": "December 8 v0.6.1 prerelease; stable listing remains v0.5.2",
+          "publishedAt": "2026-12-08T17:15:09Z"
         }
       ],
       "preview": {
@@ -8201,6 +8207,41 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "bounty-program-proposal",
+      "title": "Tari Bounty Program proposal",
+      "sourceUrl": "https://rfc.tari.com/Process/TIP-PROC-0007_bounty_program",
+      "publishedAt": "2026-12-08T19:25:22.649Z",
+      "summary": "December 9, 2026: P-TIP-PROC-7 by Fox Piacenti is marked Proposed in the published RFC. It describes bug and feature, retroactive, special-contribution and security bounties, with budgeting, eligibility, recusal and reporting rules. Fox announced that the proposal had been merged into the RFC repository for easier reading and voting; that publication does not establish adoption or an available reward budget. Read the proposal and original discussion for its current status. No application deadline is stated. The clip is a genuine static documentation walkthrough with scripts and downloads disabled.",
+      "cardSummary": "Review proposed rules for Tari contribution rewards, bounty budgets, eligibility and reporting, and join the community discussion.",
+      "cardStatus": "Proposal · Community discussion",
+      "expiresAt": null,
+      "status": "Proposed",
+      "creator": {
+        "name": "Fox Piacenti",
+        "url": "https://community.tari.com/u/Fox"
+      },
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-bounty-program-proposal-20261209.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-bounty-program-proposal-20261209.png",
+        "source": "Docs walkthrough"
+      },
+      "lastAttemptAt": "2026-12-09T14:19:03.527066+00:00",
+      "lastCheckedAt": "2026-12-09T14:19:03.527066+00:00",
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/743/1",
+          "platform": "Tari Community forum",
+          "context": "Original bounty-program proposal discussion"
+        },
+        {
+          "url": "https://community.tari.com/t/743/4",
+          "platform": "Tari Community forum",
+          "context": "Fox announces the proposal is published in the RFC repository",
+          "publishedAt": "2026-12-08T19:25:22.649Z"
+        }
+      ]
+    },
     {
       "id": "dnode-giveaway",
       "title": "DNode / Erebus builder giveaway",
