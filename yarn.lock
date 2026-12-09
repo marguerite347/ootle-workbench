@@ -79,10 +79,10 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-s3@3.1186.0":
-  version "3.1186.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1186.0.tgz#e8fdb2fa6e6ac9b87cf24d5304f5f3172536534d"
-  integrity sha512-W1cFauCb/lz1tWgvt01jHex8Ro2hOBAAdHrxjg8eeqdPWzZxncZAtC0Kl5FUOMmWkAll79K00w1p8n2CH1bM1A==
+"@aws-sdk/client-s3@3.1187.0":
+  version "3.1187.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1187.0.tgz#6c7b424396ab9ada9ddd31fbc4228dd8eb6a6680"
+  integrity sha512-KGqpN9qpleEd/M5VgPfBdevubhOaXyHn+50KpNOMcoNty/VaCt4QCbrtvGlq10fmmuU55rm5HVSvbj+0k03s+Q==
   dependencies:
     "@aws-sdk/checksums" "^3.1002.8"
     "@aws-sdk/core" "^3.981.3"
@@ -351,10 +351,10 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-providers@3.1186.0":
-  version "3.1186.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/credential-providers/-/credential-providers-3.1186.0.tgz#204c486f7208d5947ac9ad37043cf2c72ed7cd71"
-  integrity sha512-+XzneBjJoJIeNHqINDdV9fNiMCYULD5YmuYOUAQJx2ymxCZvjuFgmiLhu8mzn7fmvMgbr9nzmkvq/8RXsrynMg==
+"@aws-sdk/credential-providers@3.1187.0":
+  version "3.1187.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/credential-providers/-/credential-providers-3.1187.0.tgz#1f03c1a5545776e52d9567c6d97fb8dd5b4349d3"
+  integrity sha512-VM/oJeMcXKg7DyfXcXd0S2fxnd+FytAyRqps6w/TOEs4z4XQmwCBOlqd4rqyazGTbeZsANnyO+UFkaefi8LuGQ==
   dependencies:
     "@aws-sdk/core" "^3.981.3"
     "@aws-sdk/credential-provider-cognito-identity" "^3.972.86"
@@ -16887,10 +16887,10 @@ html-escaper@^3.0.3:
   resolved "https://registry.yarnpkg.com/html-escaper/-/html-escaper-3.0.3.tgz#4d336674652beb1dcbc29ef6b6ba7f6be6fdfed6"
   integrity sha512-RuMffC89BOWQoY0WKGpIhn5gX3iI54O6nRA0yC124NYVtzjmFWBIiFd8M0x+ZdX0P9R4lADg1mgP8C7PxGOWuQ==
 
-html-react-parser@6.1.10:
-  version "6.1.10"
-  resolved "https://registry.yarnpkg.com/html-react-parser/-/html-react-parser-6.1.10.tgz#53b1a55c9877d71474db541fd2072903780d20cd"
-  integrity sha512-MMsfO02B6eUl+Tvl5zR07nU8BgvBZwP6tcrjHOGjyzAy4/kQ6ltnVdplrCbJYj8LuxJ3NrgAvezlSJiNkiPa8A==
+html-react-parser@6.1.11:
+  version "6.1.11"
+  resolved "https://registry.yarnpkg.com/html-react-parser/-/html-react-parser-6.1.11.tgz#8a291c2e6192e349baa5ae044e3cf9e00a71fc5b"
+  integrity sha512-cAV+oyoVNrpWVraKfHnMsGqcXLv7YciJIYVd6NqkZa6MjqwshrJo//v2iyoE9Sb4LlIi7wnVjAsbAvIsFgR+fA==
   dependencies:
     domhandler "6.0.1"
     html-dom-parser "8.0.2"
@@ -18307,10 +18307,10 @@ isobject@^3.0.0, isobject@^3.0.1:
   resolved "https://registry.yarnpkg.com/isobject/-/isobject-3.0.1.tgz#4e431e92b11a9731636aa1f9c8d1ccbcfdab78df"
   integrity sha1-TkMekrEalzFjaqH5yNHMvP2reN8=
 
-isomorphic-git@1.45.3:
-  version "1.45.3"
-  resolved "https://registry.yarnpkg.com/isomorphic-git/-/isomorphic-git-1.45.3.tgz#c947dc7f7171fa94ce5ffb3b6a657281a0b2d075"
-  integrity sha512-Zdp/46GW08Jehpi1UyWg4sWlG9P0hl6MsuU3a29tLa8Cu78sfLI5kky3dkdyluoPKIcctSAqh8vW4vw/RmNJ7Q==
+isomorphic-git@1.45.6:
+  version "1.45.6"
+  resolved "https://registry.yarnpkg.com/isomorphic-git/-/isomorphic-git-1.45.6.tgz#52c3e5549b2e037d7fc47d35dbbeb01b85e33e0d"
+  integrity sha512-yBXQhYinG0BQ04KuGl4wTQ6fZKjFQ4prVmpHJeIXyfZlTl1Y3KMjqFyMOuxnmSGak0/OCWXRZi4P0OyGQPCQ5Q==
   dependencies:
     async-lock "^1.4.1"
     clean-git-ref "^2.0.1"
@@ -18320,7 +18320,6 @@ isomorphic-git@1.45.3:
     minimisted "^2.0.0"
     pako "^1.0.10"
     pify "^4.0.1"
-    sha.js "^2.4.12"
     simple-get "^4.0.1"
 
 isomorphic-textencoder@^1.0.1:
