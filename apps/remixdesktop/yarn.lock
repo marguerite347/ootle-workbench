@@ -3775,10 +3775,10 @@ isomorphic-git@1.44.20:
     sha.js "^2.4.12"
     simple-get "^4.0.1"
 
-isomorphic-git@1.45.3:
-  version "1.45.3"
-  resolved "https://registry.yarnpkg.com/isomorphic-git/-/isomorphic-git-1.45.3.tgz#c947dc7f7171fa94ce5ffb3b6a657281a0b2d075"
-  integrity sha512-Zdp/46GW08Jehpi1UyWg4sWlG9P0hl6MsuU3a29tLa8Cu78sfLI5kky3dkdyluoPKIcctSAqh8vW4vw/RmNJ7Q==
+isomorphic-git@1.45.6:
+  version "1.45.6"
+  resolved "https://registry.yarnpkg.com/isomorphic-git/-/isomorphic-git-1.45.6.tgz#52c3e5549b2e037d7fc47d35dbbeb01b85e33e0d"
+  integrity sha512-yBXQhYinG0BQ04KuGl4wTQ6fZKjFQ4prVmpHJeIXyfZlTl1Y3KMjqFyMOuxnmSGak0/OCWXRZi4P0OyGQPCQ5Q==
   dependencies:
     async-lock "^1.4.1"
     clean-git-ref "^2.0.1"
@@ -3788,7 +3788,6 @@ isomorphic-git@1.45.3:
     minimisted "^2.0.0"
     pako "^1.0.10"
     pify "^4.0.1"
-    sha.js "^2.4.12"
     simple-get "^4.0.1"
 
 jake@^10.8.5:
