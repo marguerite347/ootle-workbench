@@ -33,10 +33,10 @@ export function EcosystemResources() {
       <figure><video controls muted playsInline preload="none" src={item.preview.video} poster={item.preview.image} aria-label={`${item.title} recording`}/></figure>
       <h3><a href={item.sourceUrl} target="_blank" rel="noreferrer">{item.title}</a></h3>
       <p className="ootle-card-summary">{item.cardSummary}</p>
-      <div className="ootle-resource-status"><strong>{item.cardStatus}</strong><span>Announcement</span></div>
+      <div className="ootle-resource-status"><strong>{item.cardStatus}</strong><span>{recordingLabel(item.preview.source)}</span></div>
       <p className="ootle-card-byline">{item.creator ? `${item.creator.name} · ` : ''}{item.publishedAt.slice(0,10)}</p>
-      <a href={item.sourceUrl} target="_blank" rel="noreferrer">Original post</a>
-      <details className="ootle-card-details"><summary aria-label={`Details about ${item.title}`}>Details</summary><p>{item.summary}</p><p>{item.preview.source}</p></details>
+      <a href={item.discussionLinks?.[0]?.url || item.sourceUrl} target="_blank" rel="noreferrer">Original post</a>
+      <details className="ootle-card-details"><summary aria-label={`Details about ${item.title}`}>Details</summary><p>{item.summary}</p><p>{item.preview.source}</p><a href={item.sourceUrl} target="_blank" rel="noreferrer">Source</a>{item.discussionLinks?.map(post => <p key={post.url}><a href={post.url} target="_blank" rel="noreferrer">Discussion · {post.platform}</a></p>)}</details>
     </article>)}</div></>}
     {!records.length && !opportunities.length && <p role="status">No matching resources.</p>}
     <p className="ootle-note"><a href="https://ootle-lobby-preview.vercel.app/#ecosystem-resources" target="_blank" rel="noreferrer">View the ecosystem in the Lobby</a></p>
