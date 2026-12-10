@@ -3598,7 +3598,7 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "BzMiner",
-      "summary": "December 7, 2026 source review: BzMiner v100.93 reports a fix for MoneroOcean measuring Tari C29 before tuning finished; the README says older cached C29 rates are remeasured after updating. It also reports fewer lost shares during development-fee switches, faster Windows multi-GPU startup and improvements to other algorithms. These are maintainer-reported changes, not measured results here. The current C29 guide links v100.93 and specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee. C29 excludes Intel, CPU and macOS; expanded Verus GPU support does not change that restriction. The README remains inconsistent about localhost versus all-interface dashboard defaults and says there is no password; use an explicit localhost bind to confine controls. No miner was acquired or executed, and no open-source license was established for the miner. The retained December 3 recording shows the earlier v100.91 announcement, not v100.93 or a running miner.",
+      "summary": "December 10, 2026 release review: BzMiner v100.94 reports restored NVIDIA mining with CUDA 12 R570/R575 drivers, algorithm optimizations, and fixes to temperature-paused hashrates and deselected-card overclock handling. These are maintainer-reported changes, not measured results here. The retained Tari C29 guidance specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee; C29 excludes Intel, CPU and macOS. Other supported algorithms do not remove those restrictions. The README has conflicting dashboard default descriptions and no password; an explicit localhost bind confines controls. No miner was acquired or executed, and no open-source miner license was established. The December 10 recording is a v100.94 announcement walkthrough, not a running miner.",
       "status": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
       "cardSummary": "Mine Tari with supported graphics cards using a multi-coin miner with hardware monitoring and a configurable dashboard.",
       "cardStatus": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
@@ -3613,8 +3613,8 @@
       "license": null,
       "network": "Tari L1 mainnet",
       "platform": "Windows/Linux · ~10 GB NVIDIA / 8.5 GB AMD VRAM",
-      "upstreamRevision": "v100.93",
-      "sourceUpdatedAt": "2026-12-07T01:24:17Z",
+      "upstreamRevision": "v100.94",
+      "sourceUpdatedAt": "2026-12-10T04:51:24Z",
       "lastCheckedAt": "2026-11-05T01:40:44.933962+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -3653,14 +3653,19 @@
           "url": "https://github.com/bzminer/bzminer/releases/tag/v100.93",
           "platform": "GitHub",
           "context": "BzMiner v100.93 release announcement"
+        },
+        {
+          "url": "https://github.com/bzminer/bzminer/releases/tag/v100.94",
+          "platform": "GitHub",
+          "context": "BzMiner v100.94 release announcement"
         }
       ],
       "preview": {
-        "video": "https://lobby.tari.com/previews/community/resource-bzminer-10091-20261203.mp4",
-        "image": "https://lobby.tari.com/previews/community/resource-bzminer-10091-20261203.png",
+        "video": "https://lobby.tari.com/previews/community/resource-bzminer-20261210.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-bzminer-20261210.jpg",
         "source": "Announcement"
       },
-      "lastAttemptAt": "2026-12-07T14:07:08.388819+00:00"
+      "lastAttemptAt": "2026-12-10T14:40:11.756357+00:00"
     },
     {
       "id": "tari-ootle:learn:official-universe",
@@ -3669,13 +3674,13 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "Tari Universe",
-      "summary": "Official desktop mining application and companion wallet. Current stable v1.6.23, published November 10, 2026, bundles L2 wallet 0.54.0 from tari-ootle v0.52.0 and adds a local claim-fee cap. The v1.6.21 release introduced MainNet Ootle wallet support with per-network indexers, AMD miner-device detection, Minotari v0.6.0, payment-ID validation and PIN/binary-check protections; v1.6.22 improved wallet startup and Windows GPU firewall handling. These are release-note claims, not wallet or mining tests. Linux is community-supported; Flatpak updates remain manual. The December 7 recording shows the v1.6.23 release announcement with scripts and downloads disabled. December 7, 2026: the Minotari team announced bridge maintenance starting this afternoon UTC, expected to last no longer than 48 hours. It says new transactions will not be accepted during maintenance and earlier submissions will be completed. The notice does not give an exact start time or confirm that the bridge is already offline; follow the linked organizer thread for reopening.",
-      "status": "Desktop app · Bridge maintenance announced Dec 7",
+      "summary": "December 10, 2026 release review: official stable Tari Universe v1.6.24 was published December 9. Release notes describe L2 wallet 0.59.0 from tari-ootle v0.57.0, multiple indexers, pending-state handling for timed-out sends, PIN-state and mining-schedule fixes, and bridge status/history fixes. TARI-to-wTARI wrapping on Base is explicitly not enabled yet; the release says XTM-to-wXTM works normally. This supersedes the December 7 maintenance notice for that route, without establishing a successful bridge transaction in this review. Linux is community-supported and Flatpak updates remain manual. The December 10 recording shows the v1.6.24 release announcement with scripts and downloads disabled. No application, miner, wallet or bridge transaction was executed.",
+      "status": "Desktop app · TARI wrapping not enabled",
       "cardSummary": "Mine Tari on your desktop with a visual interface, integrated wallet and Ootle balance view.",
-      "cardStatus": "Desktop app · Bridge maintenance announced Dec 7",
+      "cardStatus": "Desktop app · TARI wrapping not enabled",
       "sourceUrl": "https://github.com/tari-project/universe",
       "repoUrl": "https://github.com/tari-project/universe",
-      "docsUrl": "https://github.com/tari-project/universe/releases/tag/v1.6.23",
+      "docsUrl": "https://github.com/tari-project/universe/releases/tag/v1.6.24",
       "demoUrl": null,
       "creator": {
         "name": "Tari contributors",
@@ -3684,8 +3689,8 @@
       "license": null,
       "network": "Tari L1 mainnet; Ootle MainNet support in release v1.6.21 and later",
       "platform": "Windows / macOS / Linux",
-      "upstreamRevision": "v1.6.23",
-      "sourceUpdatedAt": "2026-11-10T12:27:35Z",
+      "upstreamRevision": "v1.6.24",
+      "sourceUpdatedAt": "2026-12-09T21:24:30Z",
       "lastCheckedAt": "2026-11-02T19:48:15.922Z",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -3738,7 +3743,7 @@
         {
           "url": "https://github.com/tari-project/universe/releases/tag/v1.6.23",
           "platform": "GitHub release",
-          "context": "Current stable release v1.6.23"
+          "context": "Historical stable release v1.6.23"
         },
         {
           "url": "https://github.com/tari-project/universe/releases/tag/v1.6.21",
@@ -3749,14 +3754,19 @@
           "url": "https://community.tari.com/t/853/1",
           "platform": "Tari Community forum",
           "context": "Minotari bridge scheduled maintenance announcement, December 7"
+        },
+        {
+          "url": "https://github.com/tari-project/universe/releases/tag/v1.6.24",
+          "platform": "GitHub release",
+          "context": "Stable v1.6.24 and explicit TARI wrapping availability notice"
         }
       ],
       "preview": {
-        "video": "https://lobby.tari.com/previews/community/resource-official-universe-20261207.mp4",
-        "image": "https://lobby.tari.com/previews/community/resource-official-universe-20261207.jpg",
+        "video": "https://lobby.tari.com/previews/community/resource-official-universe-20261210.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-official-universe-20261210.jpg",
         "source": "Announcement"
       },
-      "lastAttemptAt": "2026-12-07T14:07:08.388819+00:00"
+      "lastAttemptAt": "2026-12-10T14:40:11.756357+00:00"
     },
     {
       "id": "tari-ootle:learn:cw-tari-wallet",
@@ -8212,7 +8222,7 @@
       "title": "Tari Bounty Program proposal",
       "sourceUrl": "https://rfc.tari.com/Process/TIP-PROC-0007_bounty_program",
       "publishedAt": "2026-12-08T19:25:22.649Z",
-      "summary": "December 9, 2026: P-TIP-PROC-7 by Fox Piacenti is marked Proposed in the published RFC. It describes bug and feature, retroactive, special-contribution and security bounties, with budgeting, eligibility, recusal and reporting rules. Fox announced that the proposal had been merged into the RFC repository for easier reading and voting; that publication does not establish adoption or an available reward budget. Read the proposal and original discussion for its current status. No application deadline is stated. The clip is a genuine static documentation walkthrough with scripts and downloads disabled.",
+      "summary": "December 10, 2026: P-TIP-PROC-7 remains Proposed in the published RFC. It describes contribution and security bounties, budgets, eligibility, recusal and reporting. Fox has opened RFC PR 204 to allow Core Contributors to receive bounties with restrictions: no self-awards or collecting a bounty they authored, and sign-off from two other Core Contributors. That amendment is still open and is not the current merged text. RFC publication does not establish adoption or an available reward budget. No application deadline is stated. The December 9 clip remains a dated walkthrough of the published proposal.",
       "cardSummary": "Review proposed rules for Tari contribution rewards, bounty budgets, eligibility and reporting, and join the community discussion.",
       "cardStatus": "Proposal · Community discussion",
       "expiresAt": null,
@@ -8226,8 +8236,8 @@
         "image": "https://lobby.tari.com/previews/community/resource-bounty-program-proposal-20261209.png",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-12-09T14:19:03.527066+00:00",
-      "lastCheckedAt": "2026-12-09T14:19:03.527066+00:00",
+      "lastAttemptAt": "2026-12-10T14:37:31.774357+00:00",
+      "lastCheckedAt": "2026-12-10T14:37:31.774357+00:00",
       "discussionLinks": [
         {
           "url": "https://community.tari.com/t/743/1",
@@ -8239,6 +8249,17 @@
           "platform": "Tari Community forum",
           "context": "Fox announces the proposal is published in the RFC repository",
           "publishedAt": "2026-12-08T19:25:22.649Z"
+        },
+        {
+          "url": "https://community.tari.com/t/743/5",
+          "platform": "Tari Community forum",
+          "context": "Fox proposes revised Core Contributor eligibility",
+          "publishedAt": "2026-12-10T01:06:56.612Z"
+        },
+        {
+          "url": "https://github.com/tari-project/rfcs/pull/204",
+          "platform": "GitHub",
+          "context": "Open proposed eligibility amendment; not merged as of December 10"
         }
       ]
     },
@@ -8469,7 +8490,7 @@
       "title": "Multisignature wallet contributor call",
       "sourceUrl": "https://community.tari.com/t/multisignature-wallets/841/1",
       "publishedAt": "2026-12-04T01:08:22.424Z",
-      "summary": "December 4, 2026: Fox invited developers to lead or contribute to a multisignature wallet implementation, and invited non-developers to share wallet use cases and product ideas. The immediate need is Tari L1; Ootle L2 support is also desirable but less urgent. blackwolfsa offered implementation guidance. This is a contributor call, not an announcement of a shipped multisignature wallet. The original post states no deadline or prize. The recording is a public announcement walkthrough with scripts and downloads disabled.",
+      "summary": "December 10, 2026: Fox invites developers and users to help shape a Tari L1 multisignature wallet; Ootle support is less urgent. In the latest reply, blackwolfsa says the cryptographic building blocks already exist and identifies wallet UI handshaking as the remaining implementation work. The reply explains participants signing input scripts and output metadata, with a leader aggregating those signatures and script offsets. This remains a contributor call, not an announcement of a shipped wallet. The original post states no deadline or prize. The December 4 recording is a dated announcement walkthrough.",
       "cardSummary": "Help shape a Tari L1 multisignature wallet by contributing implementation work, product ideas and real use cases.",
       "cardStatus": "Contributor call · Tari L1",
       "expiresAt": null,
@@ -8482,13 +8503,19 @@
         "image": "https://lobby.tari.com/previews/community/resource-multisignature-call-20261204.jpg",
         "source": "Announcement"
       },
-      "lastAttemptAt": "2026-12-04T14:20:22.209871+00:00",
-      "lastCheckedAt": "2026-12-04T14:20:22.209871+00:00",
+      "lastAttemptAt": "2026-12-10T14:37:31.774357+00:00",
+      "lastCheckedAt": "2026-12-10T14:37:31.774357+00:00",
       "discussionLinks": [
         {
           "url": "https://community.tari.com/t/multisignature-wallets/841/1",
           "platform": "Tari Community forum",
           "context": "Original contributor call"
+        },
+        {
+          "url": "https://community.tari.com/t/multisignature-wallets/841/12",
+          "platform": "Tari Community forum",
+          "context": "blackwolfsa explains existing primitives and wallet UI handshaking",
+          "publishedAt": "2026-12-10T13:26:52.621Z"
         }
       ]
     },
