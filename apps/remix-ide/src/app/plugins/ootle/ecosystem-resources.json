@@ -8257,6 +8257,46 @@
         "image": "https://lobby.tari.com/previews/community/resource-tari-pq-lab-20261206.jpg",
         "source": "Docs walkthrough"
       }
+    },
+    {
+      "id": "tari-ootle:component:ootle-governance",
+      "key": "ootle-governance",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Developer tools",
+      "title": "Ootle Governance",
+      "summary": "December 11, 2026: official Tari source for a desktop app and CLI that lets council members co-sign BurnRateGovernance::set_burn_rate transactions. The README describes a proposal, signature and submission flow through each member’s wallet daemon; it is not a general-purpose signer. It requires council membership, an on-chain fee account and walletd signing-request support. The retained revision is 191411975933e90343018a2b8bb28730976cc2ff. Its README still references pre-0.46 release setup, so it does not establish compatibility with the current Ootle release or a current mainnet deployment. No published releases or public original announcement were found in the reviewed repository and forum search. The official repository is the actual discovery page. BSD-3-Clause license. The December 11 clip is a genuine README walkthrough with scripts and downloads disabled; no software, wallet connection, signing or transaction was operated.",
+      "cardSummary": "Review a council signing tool for proposing Ootle burn-rate changes and collecting member signatures through wallet daemons.",
+      "cardStatus": "Source code · Council members",
+      "status": "Source code",
+      "sourceUrl": "https://github.com/tari-project/ootle-govapp",
+      "repoUrl": "https://github.com/tari-project/ootle-govapp",
+      "docsUrl": "https://github.com/tari-project/ootle-govapp#readme",
+      "demoUrl": null,
+      "creator": {
+        "name": "The Tari Project",
+        "url": "https://github.com/tari-project"
+      },
+      "license": "BSD-3-Clause",
+      "network": "Ootle · Deployment unconfirmed",
+      "platform": "Rust · Desktop and CLI · Council wallet daemon required",
+      "upstreamRevision": "191411975933e90343018a2b8bb28730976cc2ff",
+      "sourceUpdatedAt": "2026-10-09T12:05:11Z",
+      "lastCheckedAt": "2026-12-11T15:19:59.095730+00:00",
+      "lastAttemptAt": "2026-12-11T15:19:59.095730+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "official",
+        "network-tools"
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-ootle-governance-20261211.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootle-governance-20261211.jpg",
+        "source": "Docs walkthrough"
+      },
+      "discussionLinks": []
     }
   ],
   "opportunities": [
