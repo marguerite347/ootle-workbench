@@ -8265,7 +8265,7 @@
       "title": "Tari Bounty Program proposal",
       "sourceUrl": "https://rfc.tari.com/Process/TIP-PROC-0007_bounty_program",
       "publishedAt": "2026-12-08T19:25:22.649Z",
-      "summary": "December 10, 2026: P-TIP-PROC-7 remains Proposed in the published RFC. It describes contribution and security bounties, budgets, eligibility, recusal and reporting. Fox has opened RFC PR 204 to allow Core Contributors to receive bounties with restrictions: no self-awards or collecting a bounty they authored, and sign-off from two other Core Contributors. That amendment is still open and is not the current merged text. RFC publication does not establish adoption or an available reward budget. No application deadline is stated. The December 9 clip remains a dated walkthrough of the published proposal.",
+      "summary": "December 10, 2026: P-TIP-PROC-7 remains Proposed in the published RFC. It describes contribution and security bounties, budgets, eligibility, recusal and reporting. Fox has opened RFC PR 204 to allow Core Contributors to receive bounties with restrictions: no self-awards or collecting a bounty they authored, and sign-off from two other Core Contributors. That amendment is still open and is not the current merged text. RFC publication does not establish adoption or an available reward budget. No application deadline is stated. The December 9 clip remains a dated walkthrough of the published proposal. December 11: the official tari-project/bounties repository provides an associated issue board. Its rows include retrospective contribution awards and contest winnings alongside issues marked open, so the board is not a count of available tasks or evidence that rewards were paid. Read each issue for its actual scope and status. The board does not establish adoption of the proposed policy; PR 204 remains open. The retained clip covers the RFC, not this board.",
       "cardSummary": "Review proposed rules for Tari contribution rewards, bounty budgets, eligibility and reporting, and join the community discussion.",
       "cardStatus": "Proposal · Community discussion",
       "expiresAt": null,
@@ -8279,7 +8279,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-bounty-program-proposal-20261209.png",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-12-10T14:37:31.774357+00:00",
+      "lastAttemptAt": "2026-12-11T14:57:25.375480+00:00",
       "lastCheckedAt": "2026-12-10T14:37:31.774357+00:00",
       "discussionLinks": [
         {
@@ -8303,6 +8303,11 @@
           "url": "https://github.com/tari-project/rfcs/pull/204",
           "platform": "GitHub",
           "context": "Open proposed eligibility amendment; not merged as of December 10"
+        },
+        {
+          "url": "https://github.com/tari-project/bounties",
+          "platform": "GitHub bounty board",
+          "context": "Associated official issue board; includes retrospective awards, not an adoption or payment record"
         }
       ]
     },
