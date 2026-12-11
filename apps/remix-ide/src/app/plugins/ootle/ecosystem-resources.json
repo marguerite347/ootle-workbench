@@ -2299,12 +2299,12 @@
       "ecosystem": "tari-ootle",
       "group": "Agents",
       "title": "Tari Agent Registry",
-      "summary": "Community-maintained registry of Tari-themed skills, agents and MCP servers, published through TariTracker. November 4 inspection of the AI Resources section showed four packages with source links and declared permissions. Packages use manifests, pull-request checks and maintainer review; these are not independent security certification. One development skill declares wallet signing/spending permissions, so installing a package is a separate decision from reading its listing. MIT registry at v1.0.0; no package was installed or executed. The recording walks through repository documentation. TariTracker is an independent community service, not an official Tari agent service.",
-      "status": "Community directory",
+      "summary": "Community-maintained source registry of Tari skills, agents and MCP servers. On December 11, 2026, its TariTracker website returned a Namecheap expired-domain page, so the listing now opens the retained source repository. The former directory URL is https://taritracker.com/#ai-tools. The October 29 recording remains a repository documentation walkthrough. Earlier November 4 website observations showed four packages with source links and declared permissions; that historical observation does not establish current hosted availability. Package manifests and maintainer checks are not independent security certification. One development skill declares wallet signing/spending permissions. No package was installed or executed. The registry is an independent community project under MIT licensing.",
+      "status": "Source directory · Website unavailable",
       "sourceUrl": "https://community.tari.com/t/are-you-building-things-on-ai-looking-for-tari-mcp-and-ai-skills-want-to-share-your-work-check-out-the-tari-agent-registry/491/1",
       "repoUrl": "https://github.com/kstrycharz/tari-agent-registry",
       "docsUrl": "https://github.com/kstrycharz/tari-agent-registry#readme",
-      "demoUrl": "https://taritracker.com/#ai-tools",
+      "demoUrl": null,
       "creator": {
         "name": "_squared",
         "url": "https://github.com/kstrycharz"
@@ -2330,13 +2330,14 @@
           "context": "Community agent registry announcement"
         }
       ],
-      "cardSummary": "Find community Tari skills, agents and MCP servers with source downloads, declared permissions and contribution guidelines.",
-      "cardStatus": "Community directory",
+      "cardSummary": "Explore community Tari skills, agents and MCP servers through source documentation, declared permissions and contribution guidelines.",
+      "cardStatus": "Source directory · Website unavailable",
       "preview": {
         "video": "https://ootle-lobby-preview.vercel.app/previews/community/resource-tari-agent-registry-20261029.mp4",
         "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-tari-agent-registry-20261029.png",
         "source": "Docs walkthrough"
-      }
+      },
+      "lastAttemptAt": "2026-12-11T14:35:38.887413+00:00"
     },
     {
       "id": "tari-ootle:component:haunted-passport",
@@ -4286,10 +4287,10 @@
       "ecosystem": "tari-ootle",
       "group": "Developer tools",
       "title": "Tari Tracker",
-      "summary": "Independent community dashboard with Tari hashrates, chain height, developer activity filters and linked ecosystem tools. On November 5, 2026 the public overview loaded network data, and Refresh data plus the tari/All projects filters responded. The November 3 recording remains an app demo of those controls; its figures are fixed at capture time. The footer-linked source repository still returned 404 in both the source reader and browser. The public Telegram landing offered no message history, and the browser client required a new device login, so that channel’s messages were not reviewed. The dashboard remains accessible. No wallet, donation or download action was performed.",
-      "cardSummary": "Follow Tari network hashrates, chain height and developer activity, with links to community tools and resources.",
-      "cardStatus": "Web app",
-      "status": "Web app",
+      "summary": "Independent community dashboard for Tari hashrates, chain height, developer activity and ecosystem links. On December 11, 2026, the main domain returned a Namecheap expired-domain parking page instead of the dashboard. Server-side extraction and a direct read-only HTTP text response agreed on the changed destination. No creator-confirmed replacement was found in the reviewed sources. The November 3 recording is retained as a historical app demo; its figures and working controls describe that capture, not current availability. Earlier source-repository and Telegram access gaps remain in the review history. No wallet, donation, download or domain-management action was performed.",
+      "cardSummary": "View a community dashboard’s historical Tari hashrates, chain height and developer activity through its archived recording.",
+      "cardStatus": "Website unavailable",
+      "status": "Website unavailable",
       "sourceUrl": "https://x.com/WorldWarSquared/status/2112894915046993957",
       "docsUrl": "https://taritracker.com/",
       "creator": {
@@ -4311,7 +4312,7 @@
       "preview": {
         "video": "https://ootle-lobby-preview.vercel.app/previews/community/resource-tari-tracker-20261103-2309504960.mp4",
         "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-tari-tracker-20261103-2309504960.png",
-        "source": "App demo"
+        "source": "App demo · Nov 3 archive"
       },
       "discussionLinks": [
         {
@@ -4322,7 +4323,7 @@
         }
       ],
       "demoUrl": "https://taritracker.com/",
-      "lastAttemptAt": "2026-11-03T13:33:07.514Z",
+      "lastAttemptAt": "2026-12-11T14:35:38.887413+00:00",
       "upstreamRevision": "sha256:55f490f944bb2debde9aa1bd875489ee112150798a7245a1453f856d092edc88"
     },
     {
