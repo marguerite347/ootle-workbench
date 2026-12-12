@@ -71,6 +71,12 @@ Build workflow refinement: the updated web bundle compiled in Linux run 37676836
 
 ## Browser and regression acceptance
 
+### December 12, 2026 transport patch
+
+The December 9 advisories [GHSA-rx28-c24h-x234](https://github.com/websockets/ws/security/advisories/GHSA-rx28-c24h-x234) and [GHSA-w7p6-25gg-jppr](https://github.com/websockets/ws/security/advisories/GHSA-w7p6-25gg-jppr) affect the maintained WebSocket dependency lines. Update every locked `ws` 8.x consumer to 8.23.2 and the separately retained 7.x consumers to 7.5.15, including desktop and end-to-end test lockfiles. Preserve the existing major-version boundaries. These packages support local services and developer tooling; this review does not establish an exposed production WebSocket server in the static hosted IDE.
+
+Update the root and remixd watcher to chokidar 6.0.1, whose Node 20.19 minimum fits their declared Node requirements. Desktop retains chokidar 3.6.0 for its older Electron runtime. Lifecycle-disabled frozen installations and 23 focused checks cover file creation/change/deletion, local text/binary WebSocket round trips, both Faye consumers, HTTP routing and the existing utility regressions. The real library and production builds pass. The fresh root advisory inventory no longer reports `ws`; unrelated assessed advisories retain their separate dispositions. Exact merged-revision deployment and browser acceptance are recorded in the private daily release handoff.
+
 19 security tests and 21 existing agent-service tests pass. The local production bundle opens the Counter workspace, renders the editor and accepts edits; test edits were undone. Both malicious-link entry points were inert. Browser-to-fixture pairing authenticated, displayed a 15-file terminal approval, and denial returned an explicit refusal without invoking Cargo. This fixture is not native compilation evidence; Linux CI supplies the real Cargo result. A transient harmless iframe test was removed by reload. Desktop and 390px inspection found readable wrapping of the security controls; the inherited multi-panel IDE shell still overflows a narrow phone viewport and is not claimed to be fully mobile-optimized. Connected-agent service configuration and existing connection controls load correctly.
 
 ## Remaining boundaries
