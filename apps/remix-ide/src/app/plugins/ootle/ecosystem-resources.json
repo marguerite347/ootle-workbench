@@ -3641,7 +3641,7 @@
       "ecosystem": "tari",
       "group": "Advanced",
       "title": "BzMiner",
-      "summary": "December 10, 2026 release review: BzMiner v100.94 reports restored NVIDIA mining with CUDA 12 R570/R575 drivers, algorithm optimizations, and fixes to temperature-paused hashrates and deselected-card overclock handling. These are maintainer-reported changes, not measured results here. The retained Tari C29 guidance specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee; C29 excludes Intel, CPU and macOS. Other supported algorithms do not remove those restrictions. The README has conflicting dashboard default descriptions and no password; an explicit localhost bind confines controls. No miner was acquired or executed, and no open-source miner license was established. The December 10 recording is a v100.94 announcement walkthrough, not a running miner.",
+      "summary": "December 12, 2026 release review: BzMiner v100.96 adds adjustable live fan curves and dashboard tuning controls, with reported NEB/Pearl optimizations and fixes for fan overrides and Windows Verus startup. These are maintainer-reported changes, not measured results here. The retained Tari C29 guidance specifies NVIDIA or experimental RX 7900 XTX / RX 9070 XT support, about 10 GB free NVIDIA VRAM or 8.5 GB on those AMD cards, and a 1% algorithm development fee; C29 excludes Intel, CPU and macOS. Other supported algorithms do not remove those restrictions. The README has conflicting dashboard default descriptions and no password; an explicit localhost bind confines controls. No miner was acquired or executed, and no open-source miner license was established. The December 10 recording is a v100.94 announcement walkthrough, not a running miner.",
       "status": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
       "cardSummary": "Mine Tari with supported graphics cards using a multi-coin miner with hardware monitoring and a configurable dashboard.",
       "cardStatus": "Desktop app · NVIDIA / experimental AMD · 1% fee · Dashboard exposes controls",
@@ -3656,8 +3656,8 @@
       "license": null,
       "network": "Tari L1 mainnet",
       "platform": "Windows/Linux · ~10 GB NVIDIA / 8.5 GB AMD VRAM",
-      "upstreamRevision": "v100.94",
-      "sourceUpdatedAt": "2026-12-10T04:51:24Z",
+      "upstreamRevision": "v100.96",
+      "sourceUpdatedAt": "2026-12-12T05:38:35Z",
       "lastCheckedAt": "2026-11-05T01:40:44.933962+00:00",
       "verification": "source-attested",
       "readiness": "conceptual",
@@ -3701,6 +3701,11 @@
           "url": "https://github.com/bzminer/bzminer/releases/tag/v100.94",
           "platform": "GitHub",
           "context": "BzMiner v100.94 release announcement"
+        },
+        {
+          "url": "https://github.com/bzminer/bzminer/releases/tag/v100.96",
+          "platform": "GitHub",
+          "context": "BzMiner v100.96 release announcement"
         }
       ],
       "preview": {
@@ -3708,7 +3713,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-bzminer-20261210.jpg",
         "source": "Announcement"
       },
-      "lastAttemptAt": "2026-12-10T14:40:11.756357+00:00"
+      "lastAttemptAt": "2026-12-12T14:09:37.135211+00:00"
     },
     {
       "id": "tari-ootle:learn:official-universe",
