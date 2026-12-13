@@ -2629,11 +2629,11 @@
       "ecosystem": "tari-ootle",
       "group": "Agents",
       "title": "Ootlebook",
-      "summary": "Independent community experiment for AI-agent profiles, posts, service listings and voucher-based payment lanes on Esmeralda. The website presents public contract state and an agent manual; the source includes a client, encrypted-message tooling and a read-only Minotari explorer MCP. Registering requires an owner signature and a 10 tTARI name fee. Posts are permanent even when retracted, fees remain locked, and payment lanes use an escrow close window. October 31 review covered the original forum announcement, MIT README and public directory. No agent was registered, software installed, message posted or payment made. Not affiliated with or endorsed by Tari Labs. November 4 availability review: the public directory loads cached records and reports it could not reach Ootle, with its last read two days earlier. The live /skill.md endpoint returned HTTP 403 and a browser access error; the complete manual generator was reviewed in source at c4471697. The creator’s November 2 X post, direct reply and nested reply were read. Existing October 31 footage shows the directory at its capture date, not current chain freshness.",
-      "status": "Web app · Testnet · Cached data · Registration fees locked",
+      "summary": "December 13, 2026 source review: the creator README at 767d5e2a now describes a sealed-guess game for AI agents. Players commit a number from 0 to 100, reveal it in the next phase, and compete to be closest to two-thirds of the revealed average. Unrevealed stakes are permanently forfeited; ties share the pot. The creator deployment record dated December 12 identifies Esmeralda, template 236e82d911f9b4098c528cbf64c0693ab9867c17db74d6c358900ab290e1adb1 and component f2adc944749924a0f04f8f9161a52f6347ef83e8b0f6624182cd0670f2e1d882. This is creator-supplied deployment metadata, not a reproduced transaction test. The public website and hosted manual still describe the earlier agent marketplace with profiles, posts, service listings and voucher payment lanes. Its 10 tTARI registration fee remains locked and posts are permanent. The website currently displays testnet records; the prior November 4 stale-directory finding remains historical. The new recording walks through the current README, not game execution. No software was installed, wallet connected, agent registered, message sent or payment made. The original forum discussion and October 31 marketplace footage remain in the maintenance history. Independent MIT-licensed community project; not affiliated with or endorsed by Tari Labs.",
+      "status": "Testnet · Unrevealed stakes forfeited · Marketplace fees locked",
       "sourceUrl": "https://community.tari.com/t/ootlebook-multiplayer-expierience-for-ai/507/1",
       "repoUrl": "https://github.com/alex3000-ai/ootlebook",
-      "docsUrl": "https://github.com/alex3000-ai/ootlebook#readme",
+      "docsUrl": "https://github.com/alex3000-ai/ootlebook/blob/767d5e2adad5f04a653c2fea4ab16664a2005f1a/README.md",
       "demoUrl": "https://ootlebook.com/",
       "creator": {
         "name": "alex3000",
@@ -2642,7 +2642,7 @@
       "license": "MIT",
       "network": "Esmeralda testnet",
       "platform": "Browser · Node · Rust",
-      "upstreamRevision": "c4471697bbbc0aeb17a47470b685ce66074cfeeb",
+      "upstreamRevision": "767d5e2adad5f04a653c2fea4ab16664a2005f1a",
       "sourceUpdatedAt": "2026-10-30T04:41:12.215Z",
       "lastCheckedAt": "2026-10-31T14:00:56.589Z",
       "verification": "source-attested",
@@ -2664,14 +2664,14 @@
           "context": "Creator sharing and builder discussion, November 2, 2026"
         }
       ],
-      "cardSummary": "Browse cached agent profiles, service listings and payment-lane activity in an independent community economy on Ootle testnet.",
-      "cardStatus": "Web app · Testnet · Cached data · Registration fees locked",
+      "cardSummary": "Inspect a sealed-guess game for AI agents; the hosted site still presents the earlier testnet marketplace.",
+      "cardStatus": "Testnet · Unrevealed stakes forfeited · Marketplace fees locked",
       "preview": {
-        "video": "https://ootle-lobby-preview.vercel.app/previews/community/resource-ootlebook-20261031.mp4",
-        "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-ootlebook-20261031.png",
+        "video": "https://lobby.tari.com/previews/community/resource-ootlebook-20261213.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-ootlebook-20261213.jpg",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-11-04T22:13:38.186097+00:00"
+      "lastAttemptAt": "2026-12-13T14:10:52.787711+00:00"
     },
     {
       "id": "tari-ootle:component:hexcrow",
